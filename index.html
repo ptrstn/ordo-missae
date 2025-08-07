@@ -1,0 +1,5094 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de-DE" xml:lang="de-DE">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content />
+  <title>Ordo Missæ</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+
+:root {
+--primary-color: #8B0000; 
+--secondary-color: #4A4A4A;
+--background-color: #FEFEFE;
+--text-color: #333333;
+--border-color: #D4AF37; 
+--blockquote-bg: #F5F5DC; 
+--table-border: #B8860B; 
+--liturgical-red: #DC143C;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: "Times New Roman", "Minion Pro", "Garamond", serif;
+line-height: 1.6;
+color: var(--text-color);
+background-color: var(--background-color);
+max-width: 1000px;
+margin: 0 auto;
+padding: 20px;
+font-size: 14pt;
+}
+
+h1, h2, h3 {
+color: var(--primary-color);
+margin-top: 2rem;
+margin-bottom: 1rem;
+text-align: center;
+font-weight: bold;
+}
+h1 {
+font-size: 2.5rem;
+border-bottom: 3px solid var(--border-color);
+padding-bottom: 0.5rem;
+margin-bottom: 1rem; 
+}
+
+.subtitle {
+text-align: center;
+font-size: 1.2rem;
+color: var(--secondary-color);
+font-style: italic;
+font-weight: normal;
+margin: 0.5rem 0 2rem 0;
+letter-spacing: 0.5px;
+}
+h2 {
+font-size: 2rem;
+margin-top: 3rem;
+}
+h3 {
+font-size: 1.5rem;
+margin-top: 2rem;
+}
+
+p {
+margin-bottom: 1rem;
+text-align: justify;
+}
+
+blockquote {
+background-color: var(--blockquote-bg);
+border-left: 4px solid var(--border-color);
+margin: 1rem 0; 
+padding: 1rem 1.5rem; 
+font-style: italic;
+font-size: 0.95rem;
+border-radius: 0 5px 5px 0;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+transition: opacity 0.3s ease;
+}
+
+blockquote p {
+margin: 0 !important;
+padding: 0 !important;
+}
+blockquote.hidden {
+display: none;
+}
+
+table {
+width: 100%;
+border-collapse: separate;
+border-spacing: 0;
+margin: 1.5rem 0;
+background-color: transparent;
+}
+
+table colgroup col:first-child {
+width: 50%;
+}
+table colgroup col:last-child {
+width: 50%;
+}
+th, td {
+padding: 4px 15px; 
+text-align: left;
+border: none;
+vertical-align: top;
+background-color: transparent;
+line-height: 1.3; 
+}
+th {
+display: none; 
+}
+
+tr:hover td {
+background-color: rgba(139, 0, 0, 0.05);
+transition: background-color 0.2s ease;
+}
+
+tr.dialog-row-versicle:hover td {
+background-color: rgba(184, 134, 11, 0.08) !important;
+}
+tr.dialog-row-response:hover td {
+background-color: rgba(70, 130, 180, 0.08) !important;
+}
+
+td:first-child {
+font-style: normal; 
+color: var(--secondary-color);
+font-weight: normal; 
+}
+
+td:last-child {
+font-weight: normal;
+}
+
+.cross {
+color: var(--liturgical-red);
+font-weight: bold;
+font-size: 1.2em;
+}
+
+.bible-verse {
+text-align: center;
+color: var(--primary-color);
+font-weight: bold;
+font-style: normal; 
+margin: 1.5rem 0 1rem 0;
+font-size: 1.3rem; 
+letter-spacing: 0.3px;
+}
+
+em.bible-verse {
+display: block;
+text-align: center;
+color: var(--primary-color);
+font-weight: bold;
+font-style: normal !important; 
+margin: 1.5rem 0 1rem 0;
+font-size: 1.3rem; 
+letter-spacing: 0.3px;
+}
+
+.dialog-versicle {
+color: #B8860B !important; 
+font-weight: bold;
+}
+.dialog-response {
+color: #4682B4 !important; 
+font-weight: bold;
+}
+
+tr.dialog-row-versicle td {
+background-color: rgba(184, 134, 11, 0.04) !important; 
+}
+tr.dialog-row-response td {
+background-color: rgba(70, 130, 180, 0.04) !important; 
+}
+
+.nav-sidebar {
+position: fixed;
+left: 0;
+top: 0;
+width: 250px;
+height: 100vh;
+background-color: var(--background-color);
+border-right: 2px solid var(--border-color);
+padding: 10px 10px 120px 15px; 
+overflow-y: auto;
+overflow-x: hidden;
+z-index: 999;
+box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+transform: translateX(-100%);
+transition: transform 0.3s ease;
+box-sizing: border-box;
+scrollbar-width: thin; 
+scrollbar-color: var(--border-color) transparent; 
+}
+
+.nav-sidebar::-webkit-scrollbar {
+width: 6px;
+}
+.nav-sidebar::-webkit-scrollbar-track {
+background: transparent;
+}
+.nav-sidebar::-webkit-scrollbar-thumb {
+background-color: var(--border-color);
+border-radius: 3px;
+}
+.nav-sidebar::-webkit-scrollbar-thumb:hover {
+background-color: var(--primary-color);
+}
+.nav-sidebar.open {
+transform: translateX(0);
+}
+.nav-sidebar h3 {
+color: var(--primary-color);
+font-size: 1.2rem;
+margin-bottom: 15px;
+text-align: center;
+border-bottom: 1px solid var(--border-color);
+padding-bottom: 10px;
+}
+.nav-sidebar ul {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+.nav-sidebar li {
+margin-bottom: 4px;
+}
+
+.nav-sidebar > ul > li {
+border-bottom: 1px solid #eee;
+padding-bottom: 8px;
+margin-bottom: 12px;
+}
+.nav-sidebar a {
+display: block;
+padding: 8px 15px;
+color: var(--text-color);
+text-decoration: none;
+border-radius: 3px;
+transition: all 0.2s ease;
+font-size: 0.95rem;
+font-weight: normal;
+}
+
+.nav-sidebar a.chapter-main {
+font-weight: 600;
+font-size: 1rem;
+color: var(--primary-color);
+padding-left: 10px;
+}
+
+.nav-sidebar a.chapter-sub {
+font-size: 0.9rem;
+padding-left: 25px;
+color: var(--secondary-color);
+font-style: italic;
+}
+.nav-sidebar a:hover {
+background-color: rgba(139, 0, 0, 0.08);
+color: var(--primary-color);
+}
+.nav-sidebar a.active {
+background-color: var(--primary-color);
+color: white;
+font-weight: bold;
+}
+
+.nav-subsections {
+max-height: 0;
+overflow: hidden;
+transition: max-height 0.3s ease;
+margin-top: 4px;
+}
+.nav-subsections.expanded {
+max-height: 1000px; 
+}
+
+.chapter-toggle {
+float: right;
+transition: transform 0.2s ease;
+font-size: 0.8rem;
+color: #999;
+}
+.chapter-toggle.expanded {
+transform: rotate(90deg);
+}
+
+.nav-toggle {
+position: fixed;
+top: 20px;
+left: 20px;
+background-color: var(--primary-color);
+color: white;
+border: none;
+padding: 10px 15px;
+border-radius: 5px;
+cursor: pointer;
+font-size: 18px;
+z-index: 1001;
+box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+transition: all 0.3s ease;
+}
+.nav-toggle:hover {
+background-color: #A52A2A;
+transform: translateY(-2px);
+}
+
+.explanation-toggle {
+position: fixed;
+top: 20px;
+right: 20px;
+background-color: var(--primary-color);
+color: white;
+border: none;
+padding: 12px 20px;
+border-radius: 25px;
+cursor: pointer;
+font-size: 14px;
+font-weight: bold;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+transition: all 0.3s ease;
+z-index: 1000;
+}
+
+body.nav-open {
+margin-left: 250px;
+}
+
+.chapter-indicator {
+position: fixed;
+bottom: 20px;
+left: 50%;
+transform: translateX(-50%);
+background-color: rgba(139, 0, 0, 0.9);
+color: white;
+padding: 8px 16px;
+border-radius: 20px;
+font-size: 0.9rem;
+z-index: 1000;
+opacity: 0;
+transition: opacity 0.3s ease;
+}
+.explanation-toggle:hover {
+background-color: #A52A2A;
+transform: translateY(-2px);
+box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+.explanation-toggle:active {
+transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+body {
+padding: 15px;
+font-size: 12pt;
+}
+h1 {
+font-size: 2rem;
+}
+h2 {
+font-size: 1.5rem;
+}
+table {
+font-size: 0.9rem;
+}
+th, td {
+padding: 8px 10px;
+}
+.explanation-toggle {
+top: 80px;
+right: 10px;
+padding: 10px 15px;
+font-size: 12px;
+}
+.nav-toggle {
+top: 10px;
+left: 10px;
+padding: 8px 12px;
+font-size: 16px;
+}
+.nav-sidebar {
+width: 100%;
+transform: translateX(-100%);
+}
+body.nav-open {
+margin-left: 0;
+}
+.chapter-indicator {
+bottom: 10px;
+font-size: 0.8rem;
+padding: 6px 12px;
+}
+}
+@media (max-width: 480px) {
+body {
+padding: 10px;
+font-size: 11pt;
+}
+blockquote {
+padding: 0.8rem 1rem;
+font-size: 0.9rem;
+}
+table {
+font-size: 0.8rem;
+}
+}
+
+@media print {
+.explanation-toggle,
+.nav-toggle,
+.nav-sidebar,
+.chapter-indicator {
+display: none;
+}
+body {
+font-size: 12pt;
+max-width: none;
+margin: 0;
+padding: 0;
+}
+blockquote {
+break-inside: avoid;
+background-color: #F5F5F5 !important;
+border: 1px solid #CCC;
+}
+table {
+break-inside: avoid;
+box-shadow: none;
+border: 1px solid var(--table-border);
+}
+h1, h2, h3 {
+break-after: avoid;
+}
+}
+
+em {
+font-style: italic;
+color: var(--secondary-color);
+}
+strong {
+font-weight: bold;
+color: var(--primary-color);
+}
+
+.psalm-verse {
+margin-bottom: 0.5rem;
+}
+.doxology {
+margin-top: 1rem;
+font-style: italic;
+}
+
+@keyframes fadeIn {
+from { opacity: 0; }
+to { opacity: 1; }
+}
+@keyframes fadeOut {
+from { opacity: 1; }
+to { opacity: 0; }
+}
+.fade-in {
+animation: fadeIn 0.3s ease-in;
+}
+.fade-out {
+animation: fadeOut 0.3s ease-out;
+}</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Ordo Missæ</h1>
+<p class="subtitle">Die Ordnung der Heiligen Messe nach der
+außerordentlichen Form des römischen Ritus</p>
+<p class="author"></p>
+</header>
+<!-- Seite 9 -->
+<h2 id="vormesse">Vormesse</h2>
+<h3 id="einzug-und-stufengebet">Einzug und Stufengebet</h3>
+<blockquote>
+<p>An Sonntagen geht dem feierlichen Amt gewöhnlich das Taufgedächtnis
+voraus. Dazu wird während der Austeilung des Weihwassers das
+<strong>Aspérges</strong>, in der österlichen Zeit aber das <strong>Vidi
+aquam</strong> gesungen. Nachdem der Priester und seine Assistenten sich
+in der Sakristei betend angekleidet haben, schreiten sie zum Altar.
+Selbst in der einfachsten Form der Messe hat der Zutritt zum Altar den
+Charakter einer feierlichen Prozession. Sobald die Sakristeiglocke
+ertönt, erhebt sich das Volk, um im Priester Christus zu ehren und sich
+innerlich, im Herzen, dem Altar zu nahen. Zu Beginn der Messe betet der
+Priester vor den Stufen des Altares im Wechsel mit den Altardienern das
+Stufengebet.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 45%" />
+<col style="width: 54%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>In nómine <strong>✠</strong> Patris, et Fílii, et Spíritus Sancti.
+Amen.</td>
+<td>Im Namen des <strong>✠</strong> Vaters und des Sohnes und des
+Heiligen Geistes. Amen.</td>
+</tr>
+<tr class="even">
+<td>Introíbo ad altáre Dei.</td>
+<td>Eintreten will ich zum Altare Gottes.</td>
+</tr>
+<tr class="odd">
+<td>℟ Ad Deum, qui lætíficat iuventútem meam.</td>
+<td>℟ Zu Gott, der meine Jugend erfreut.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Der folgende Psalm entfällt im Requiem und in der Passionszeit. Es
+folgt dann sofort das <strong>Adiutórium nostrum</strong>.</p>
+</blockquote>
+<p><em>Psalm 42, 1–5</em></p>
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Iúdica me, Deus, et discérne causam meam de gente non sancta: ab
+hómine iníquo et dolóso érue me.</td>
+<td>℣ Richte mich, Gott, und entscheide meine Sache gegen ein unheiliges
+Volk, vom ungerechten und tückischen Menschen rette mich.</td>
+</tr>
+<tr class="even">
+<td>℟ Quia tu es, Deus, fortitúdo mea: quare me repulísti, et quare
+tristis incédo, dum afflígit me inimícus?</td>
+<td>℟ Denn Du bist, Gott, meine Stärke; warum hast Du mich verstoßen,
+und warum geh ich traurig einher, da der Feind mich bedrängt?</td>
+</tr>
+<tr class="odd">
+<td>℣ Emítte lucem tuam et veritátem tuam: ipsa me deduxérunt, et
+adduxérunt in montem sanctum tuum et in tabernácula tua.</td>
+<td>℣ Sende aus Dein Licht und Deine Wahrheit; sie haben mich geleitet
+und mich herbeigeführt zu Deinem heiligen Berg und in Dein Gezelt.</td>
+</tr>
+<tr class="even">
+<td>℟ Et introíbo ad altáre Dei: ad Deum, qui lætíficat iuventútem
+meam.</td>
+<td>℟ Und eintreten will ich zum Altare Gottes, zu Gott, der meine
+Jugend erfreut.</td>
+</tr>
+<tr class="odd">
+<td>℣ Confitébor tibi in cíthara, Deus, Deus meus: quare tristis es,
+ánima mea, et quare contúrbas me?</td>
+<td>℣ Ich will Dich preisen auf der Zither, Gott, mein Gott; warum bist
+du traurig, meine Seele, und warum verwirrst du mich?</td>
+</tr>
+<tr class="even">
+<td>℟ Spera in Deo, quóniam adhuc confitébor illi: salutáre vultus mei,
+et Deus meus.</td>
+<td>℟ Hoffe auf Gott, denn noch will ich ihn preisen; er ist das Heil
+meines Angesichts und mein Gott.</td>
+</tr>
+<tr class="odd">
+<td>℣ Glória Patri, et Fílio, et Spíritui Sancto.</td>
+<td>℣ Ehre sei dem Vater und dem Sohn und dem Heiligen Geist.</td>
+</tr>
+<tr class="even">
+<td>℟ Sicut erat in princípio, et nunc, et semper: et in sǽcula
+sæculórum. Amen.</td>
+<td>℟ Wie es war im Anfang, so auch jetzt und allezeit und in Ewigkeit.
+Amen.</td>
+</tr>
+<tr class="odd">
+<td>℣ Introíbo ad altáre Dei.</td>
+<td>℣ Eintreten will ich zum Altare Gottes.</td>
+</tr>
+<tr class="even">
+<td>℟ Ad Deum, qui lætíficat iuventútem meam.</td>
+<td>℟ Zu Gott, der meine Jugend erfreut.</td>
+</tr>
+<tr class="odd">
+<td>℣ Adiutórium <strong>✠</strong> nostrum in nómine Dómini.</td>
+<td>℣ Unsere Hilfe <strong>✠</strong> ist im Namen des Herrn.</td>
+</tr>
+<tr class="even">
+<td>℟ Qui fecit cælum et terram.</td>
+<td>℟ Der Himmel und Erde erschaffen hat.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 11 -->
+<h3 id="schuldbekenntnis">Schuldbekenntnis</h3>
+<blockquote>
+<p>Gleich dem Zöllner im Tempel (vgl. Lk 18, 13), betet der Priester
+tief verneigt das Schuldbekenntnis und schlägt sich zu den Worten
+<strong>mea culpa, mea culpa, mea máxima culpa</strong> dreimal an die
+Brust.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 41%" />
+<col style="width: 58%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Confíteor Deo omnipoténti,</td>
+<td>Ich bekenne Gott, dem Allmächtigen,</td>
+</tr>
+<tr class="even">
+<td>beátæ Maríæ semper Vírgini,</td>
+<td>der seligen, allzeit reinen Jungfrau Maria,</td>
+</tr>
+<tr class="odd">
+<td>beáto Michǽli Archángelo,</td>
+<td>dem hl. Erzengel Michael,</td>
+</tr>
+<tr class="even">
+<td>beáto Ioánni Baptístæ,</td>
+<td>dem hl. Johannes dem Täufer,</td>
+</tr>
+<tr class="odd">
+<td>sanctis Apóstolis Petro et Paulo,</td>
+<td>den hll. Aposteln Petrus und Paulus,</td>
+</tr>
+<tr class="even">
+<td>ómnibus Sanctis,</td>
+<td>allen Heiligen,</td>
+</tr>
+<tr class="odd">
+<td>et vobis, fratres:</td>
+<td>und euch, Brüder:</td>
+</tr>
+<tr class="even">
+<td>quia peccávi nimis</td>
+<td>dass ich viel gesündigt habe</td>
+</tr>
+<tr class="odd">
+<td>cogitatióne, verbo et ópere:</td>
+<td>in Gedanken, Worten und Werken:</td>
+</tr>
+<tr class="even">
+<td><strong>mea culpa, mea culpa, mea máxima culpa.</strong></td>
+<td><strong>durch meine Schuld, durch meine Schuld, durch meine
+übergroße Schuld.</strong></td>
+</tr>
+<tr class="odd">
+<td>Ideo precor beátam Maríam semper Vírginem,</td>
+<td>Darum bitte ich die selige, allzeit reine Jungfrau Maria,</td>
+</tr>
+<tr class="even">
+<td>beátum Micháélem Archángelum,</td>
+<td>den hl. Erzengel Michael,</td>
+</tr>
+<tr class="odd">
+<td>beátum Ioánnem Baptístam,</td>
+<td>den hl. Johannes den Täufer,</td>
+</tr>
+<tr class="even">
+<td>sanctos Apóstolos Petrum et Paulum,</td>
+<td>die hll. Apostel Petrus und Paulus,</td>
+</tr>
+<tr class="odd">
+<td>omnes Sanctos,</td>
+<td>alle Heiligen,</td>
+</tr>
+<tr class="even">
+<td>et vos, fratres,</td>
+<td>und euch, Brüder,</td>
+</tr>
+<tr class="odd">
+<td>oráre pro me ad Dóminum Deum nostrum.</td>
+<td>für mich zu beten bei Gott, unserem Herrn.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 45%" />
+<col style="width: 54%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℟ Misereátur tui omnípotens Deus, et, dimíssis peccátis tuis,
+perdúcat te ad vitam ætérnam.</td>
+<td>℟ Es erbarme sich deiner der allmächtige Gott, er lasse dir die
+Sünden nach und führe dich zum ewigen Leben.</td>
+</tr>
+<tr class="even">
+<td>℣ Amen.</td>
+<td>℣ Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 12 -->
+<blockquote>
+<p>Nun sprechen die Altardiener tief verneigt das Schuldbekenntnis und
+schlagen sich ebenfalls zu den Worten <strong>mea culpa …</strong>
+dreimal an die Brust.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 43%" />
+<col style="width: 56%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Confíteor Deo omnipoténti,</td>
+<td>Ich bekenne Gott, dem Allmächtigen,</td>
+</tr>
+<tr class="even">
+<td>beátæ Maríæ semper Vírgini,</td>
+<td>der seligen, allzeit reinen Jungfrau Maria,</td>
+</tr>
+<tr class="odd">
+<td>beáto Michaéli Archángelo,</td>
+<td>dem hl. Erzengel Michael,</td>
+</tr>
+<tr class="even">
+<td>beáto Ioánni Baptístæ,</td>
+<td>dem hl. Johannes dem Täufer,</td>
+</tr>
+<tr class="odd">
+<td>sanctis Apóstolis Petro et Paulo,</td>
+<td>den hll. Aposteln Petrus und Paulus,</td>
+</tr>
+<tr class="even">
+<td>ómnibus Sanctis,</td>
+<td>allen Heiligen</td>
+</tr>
+<tr class="odd">
+<td>et tibi, pater:</td>
+<td>und dir, Vater,</td>
+</tr>
+<tr class="even">
+<td>quia peccávi nimis cogitatióne, verbo et ópere:</td>
+<td>dass ich viel gesündigt habe in Gedanken, Worten und Werken,</td>
+</tr>
+<tr class="odd">
+<td>mea culpa, mea culpa, mea máxima culpa.</td>
+<td>durch meine Schuld, durch meine Schuld, durch meine übergroße
+Schuld.</td>
+</tr>
+<tr class="even">
+<td>Ideo precor beátam Maríam semper Vírginem,</td>
+<td>Darum bitte ich die selige, allzeit reine Jungfrau Maria,</td>
+</tr>
+<tr class="odd">
+<td>beátum Michaélem Archángelum,</td>
+<td>den hl. Erzengel Michael,</td>
+</tr>
+<tr class="even">
+<td>beátum Ioánnem Baptístam,</td>
+<td>den hl. Johannes den Täufer,</td>
+</tr>
+<tr class="odd">
+<td>sanctos Apóstolos Petrum et Paulum,</td>
+<td>die hll. Apostel Petrus und Paulus,</td>
+</tr>
+<tr class="even">
+<td>omnes Sanctos,</td>
+<td>alle Heiligen</td>
+</tr>
+<tr class="odd">
+<td>et te, pater,</td>
+<td>und dich, Vater,</td>
+</tr>
+<tr class="even">
+<td>oráre pro me ad Dóminum Deum nostrum.</td>
+<td>für mich zu beten bei Gott, unserem Herrn.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Beim Folgenden bleiben die Altardiener noch tief verneigt. Erst zum
+<strong>Indulgéntiam</strong> richten sie sich auf und bekreuzigen
+sich.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Misereátur vestri omnípotens Deus, et, dimíssis peccátis vestris,
+perdúcat vos ad vitam ætérnam.</td>
+<td>℣ Es erbarme sich euer der allmächtige Gott, er lasse euch die
+Sünden nach und führe euch zum ewigen Leben.</td>
+</tr>
+<tr class="even">
+<td>℟ Amen.</td>
+<td>℟ Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 13 -->
+<table>
+<colgroup>
+<col style="width: 52%" />
+<col style="width: 47%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Indulgéntiam <strong>✠</strong>, absolutiónem et remissiónem
+peccatórum nostrórum tríbuat nobis omnípotens et miséricors
+Dóminus.</td>
+<td>℣ Nachlass <strong>✠</strong>, Vergebung und Verzeihung unserer
+Sünden gewähre uns der allmächtige und barmherzige Herr.</td>
+</tr>
+<tr class="even">
+<td>℟ Amen.</td>
+<td>℟ Amen.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Die Versikel werden mit leichter Verneigung des Hauptes gebetet.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 46%" />
+<col style="width: 53%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Deus, tu convérsus vivificábis nos.</td>
+<td>℣ Gott, wende Dich uns zu und gib uns neues Leben.</td>
+</tr>
+<tr class="even">
+<td>℟ Et plebs tua lætábitur in te.</td>
+<td>℟ Dann wird Dein Volk in Dir sich freuen.</td>
+</tr>
+<tr class="odd">
+<td>℣ Osténde nobis, Dómine, misericórdiam tuam.</td>
+<td>℣ Zeige, Herr, uns Deine Huld.</td>
+</tr>
+<tr class="even">
+<td>℟ Et salutáre tuum da nobis.</td>
+<td>℟ Und schenke uns Dein Heil.</td>
+</tr>
+<tr class="odd">
+<td>℣ Dómine, exáudi oratiónem meam.</td>
+<td>℣ Herr, erhöre mein Gebet.</td>
+</tr>
+<tr class="even">
+<td>℟ Et clamor meus ad te véniat.</td>
+<td>℟ Und lass mein Rufen zu Dir kommen.</td>
+</tr>
+<tr class="odd">
+<td>℣ Dóminus vobíscum.</td>
+<td>℣ Der Herr sei mit euch.</td>
+</tr>
+<tr class="even">
+<td>℟ Et cum spíritu tuo.</td>
+<td>℟ Und mit deinem Geiste.</td>
+</tr>
+<tr class="odd">
+<td>℣ Orémus.</td>
+<td>℣ Lasset uns beten.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Das folgende Gebet erinnert an den alttestamentlichen Gottesdienst,
+bei dem der Priester nur einmal im Jahr ins Allerheiligste eintreten
+durfte. Der Priester betet es still, während er zum Altar
+emporsteigt.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Aufer a nobis, quǽsumus, Dómine, iniquitátes nostras: ut ad Sancta
+sanctórum puris mereámur méntibus introíre. Per Christum, Dóminum
+nostrum. Amen.</td>
+<td>Nimm weg von uns, so bitten wir, Herr, unsere Sünden, damit wir ins
+Allerheiligste mit reinem Herzen einzutreten vermögen. Durch Christus,
+unseren Herrn. Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 14 -->
+<blockquote>
+<p>Er legt beide Hände auf den Altar und küsst ihn. Dieser Kuss gilt den
+Märtyrerreliquien, die nach uraltem Brauch in jedem konsekrierten Altar
+eingelassen sind (vgl. auch Offb 6,9). Diese Heiligen, die ihr Blut für
+Christus vergossen haben, vertreten die triumphierende Kirche des
+Himmels.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Orámus te, Dómine, per mérita Sanctórum tuórum, quorum relíquiæ hic
+sunt, et ómnium Sanctórum: ut indúlgére dignéris ómnia peccáta mea.
+Amen.</td>
+<td>Wir bitten Dich, Herr, durch die Verdienste Deiner Heiligen, deren
+Reliquien hier ruhen, und aller Heiligen, Du mögest gnädig nachlassen
+alle meine Sünden. Amen.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p>In einer feierlichen Messe (levitiertes oder gesungenes Amt) wird nun
+der Altar beweihräuchert. Dies erinnert an die Altarweihe und auch an
+jene Wolke, die im Alten Testament ein Zeichen für die Gegenwart Gottes
+war. Zur Segnung des Weihrauchs spricht der Priester:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ab illo bene <strong>✠</strong> dicáris, in cuius honóre cremáberis.
+Amen.</td>
+<td>Sei gesegnet <strong>✠</strong> durch den, zu dessen Ehre du
+verbrennst. Amen.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p>Auf der Epistelseite liest der Priester den Introitus, zu dessen
+ersten Worten er sich – außer im Requiem – bekreuzigt.<br />
+Die Stellen, an denen die wechselnden Teile in den <em>Ordo Missæ</em>
+eingefügt werden, sind im Folgenden mit einem roten Kreis
+<strong>⊙</strong> gekennzeichnet.</p>
+</blockquote>
+<h3 id="introitus">Introitus</h3>
+<p><strong>⊙ Introitus</strong> <em>(zu finden beim entsprechenden Tag
+oder Fest)</em></p>
+<h3 id="kyrie">Kyrie</h3>
+<blockquote>
+<p>Die Neunzahl der Kyrie-Anrufungen geht auf den hl. Papst Gregor den
+Großen zurück († 604). Das Kyrie ist eine Huldigung an den dreifaltigen
+Gott und zugleich ein Ruf um sein Erbarmen.</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Kýrie, eléison.</td>
+<td>℣ Herr, erbarme Dich.</td>
+</tr>
+<tr class="even">
+<td>℟ Kýrie, eléison.</td>
+<td>℟ Herr, erbarme Dich.</td>
+</tr>
+<tr class="odd">
+<td>℣ Kýrie, eléison.</td>
+<td>℣ Herr, erbarme Dich.</td>
+</tr>
+<tr class="even">
+<td>℟ Christe, eléison.</td>
+<td>℟ Christus, erbarme Dich.</td>
+</tr>
+<tr class="odd">
+<td>℣ Christe, eléison.</td>
+<td>℣ Christus, erbarme Dich.</td>
+</tr>
+<tr class="even">
+<td>℟ Christe, eléison.</td>
+<td>℟ Christus, erbarme Dich.</td>
+</tr>
+<tr class="odd">
+<td>℣ Kýrie, eléison.</td>
+<td>℣ Herr, erbarme Dich.</td>
+</tr>
+<tr class="even">
+<td>℟ Kýrie, eléison.</td>
+<td>℟ Herr, erbarme Dich.</td>
+</tr>
+<tr class="odd">
+<td>℣ Kýrie, eléison.</td>
+<td>℣ Herr, erbarme Dich.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 15 -->
+<h3 id="gloria">Gloria</h3>
+<blockquote>
+<p>Je nach liturgischem Tag betet der Priester in der Mitte des Altares
+das Glória. Es erinnert an den Gesang der Engel auf den Fluren von
+Bethlehem (Lk 2,14). Bei den mit <strong>°</strong> gekennzeichneten
+Stellen <strong>neigt man das Haupt</strong> und <strong>bekreuzigt
+sich</strong> beim <strong>✠</strong> am Ende.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Glória in excélsis <strong>°</strong> Deo.</td>
+<td>Ehre sei <strong>°</strong> Gott in der Höhe.</td>
+</tr>
+<tr class="even">
+<td>Et in terra pax homínibus bonæ voluntátis.</td>
+<td>Und auf Erden Friede den Menschen, die guten Willens sind.</td>
+</tr>
+<tr class="odd">
+<td>Laudámus te.</td>
+<td>Wir loben Dich.</td>
+</tr>
+<tr class="even">
+<td>Benedícimus te.</td>
+<td><strong>°</strong> Wir preisen Dich.</td>
+</tr>
+<tr class="odd">
+<td><strong>°</strong> Adorámus te.</td>
+<td><strong>°</strong> Wir beten Dich an.</td>
+</tr>
+<tr class="even">
+<td>Glorificámus te.</td>
+<td>Wir verherrlichen Dich.</td>
+</tr>
+<tr class="odd">
+<td><strong>°</strong> Grátias ágimus tibi propter magnam glóriam
+tuam.</td>
+<td><strong>°</strong> Wir sagen Dir Dank ob Deiner großen
+Herrlichkeit.</td>
+</tr>
+<tr class="even">
+<td>Dómine Deus, Rex cæléstis,</td>
+<td>Herr und Gott, König des Himmels,</td>
+</tr>
+<tr class="odd">
+<td>Deus Pater omnípotens.</td>
+<td>Gott, allmächtiger Vater.</td>
+</tr>
+<tr class="even">
+<td>Dómine Fili unigénite, <strong>°</strong> Iesu Christe.</td>
+<td>Herr <strong>°</strong> Jesus Christus, eingeborener Sohn.</td>
+</tr>
+<tr class="odd">
+<td>Dómine Deus, Agnus Dei, Fílius Patris.</td>
+<td>Herr und Gott, Lamm Gottes, Sohn des Vaters.</td>
+</tr>
+<tr class="even">
+<td>Qui tollis peccáta mundi,</td>
+<td>Du nimmst hinweg die Sünden der Welt:</td>
+</tr>
+<tr class="odd">
+<td>miserére nobis.</td>
+<td>Erbarme Dich unser.</td>
+</tr>
+<tr class="even">
+<td>Qui tollis peccáta mundi,</td>
+<td>Du nimmst hinweg die Sünden der Welt:</td>
+</tr>
+<tr class="odd">
+<td><strong>°</strong> súscipe deprecatiónem nostram.</td>
+<td><strong>°</strong> Nimm unser Flehen gnädig auf.</td>
+</tr>
+<tr class="even">
+<td>Qui sedes ad déxteram Patris,</td>
+<td>Du sitzest zur Rechten des Vaters:</td>
+</tr>
+<tr class="odd">
+<td>miserére nobis.</td>
+<td>Erbarme Dich unser.</td>
+</tr>
+<tr class="even">
+<td>Quóniam tu solus Sanctus.</td>
+<td>Denn Du allein bist der Heilige.</td>
+</tr>
+<tr class="odd">
+<td>Tu solus Dóminus.</td>
+<td>Du allein der Herr.</td>
+</tr>
+<tr class="even">
+<td>Tu solus Altíssimus, <strong>°</strong> Iesu Christe.</td>
+<td>Du allein der Höchste, <strong>°</strong> Jesus Christus.</td>
+</tr>
+<tr class="odd">
+<td>Cum Sancto Spíritu: <strong>✠</strong> in glória Dei Patris.</td>
+<td>Mit dem Heiligen Geist, <strong>✠</strong> in der Herrlichkeit
+Gottes des Vaters.</td>
+</tr>
+<tr class="even">
+<td>Amen.</td>
+<td>Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 15 -->
+<blockquote>
+<p>Der Priester küsst den Altar, wendet sich um, breitet beide Arme zum
+Volk hin aus und spricht:</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Dóminus vobíscum.</td>
+<td>℣ Der Herr sei mit euch.</td>
+</tr>
+<tr class="even">
+<td>℟ Et cum spíritu tuo.</td>
+<td>℟ Und mit deinem Geiste.</td>
+</tr>
+<tr class="odd">
+<td>℣ Orémus.</td>
+<td>℣ Lasset uns beten.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="oration">Oration</h3>
+<p><strong>⊙ Oration</strong> <em>(zu finden beim entsprechenden Tag
+oder Fest)</em></p>
+<blockquote>
+<p>Dann singt oder spricht er auf der Epistelseite mit erhobenen Händen
+(in der sog. „Orantenhaltung“) die Oration. Die Haltung der „Orante“
+bedeutet, dass der Priester dieses Gebet kraft seines Amtes im Namen der
+Kirche vollzieht. Nach der Oration antwortet man: ℟ Amen. Dann folgt die
+Lesung.</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℟ Amen.</td>
+<td>℟ Amen.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="lesung">Lesung</h3>
+<p><strong>⊙ Lesung</strong> <em>(zu finden beim entsprechenden Tag oder
+Fest)</em></p>
+<blockquote>
+<p>Nach der Lesung lautet die Antwort: ℟ Deo grátias. / Dank sei
+Gott.</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℟ Deo grátias.</td>
+<td>℟ Dank sei Gott.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="graduale-alleluja-tractus">Graduale/ Alleluja/ Tractus</h3>
+<p><strong>⊙ Zwischengesang</strong> <em>(zu finden beim entsprechenden
+Tag oder Fest)</em></p>
+<blockquote>
+<p>Als Zwischengesang rezitiert der Priester und singt die Schola:<br />
+- während des Jahres: Graduale und Allelujavers<br />
+- in der Vorfasten- und Fastenzeit: Graduale und Tractus<br />
+- in der österlichen Zeit: zwei Allelujaverse<br />
+Eine zusätzliche „Sequenz“ gibt es nur an Ostern, Pfingsten,
+Fronleichnam, dem Fest der Sieben Schmerzen Mariens und im
+Requiem.<br />
+Nun wird das Messbuch von der Epistelseite auf die Evangelienseite
+hinübergetragen. Dies ist nach dem antiken Raumverständnis die würdigere
+Seite, denn vom Altarkreuz aus gesehen liegt sie rechts (d. h. zur
+Rechten des Gekreuzigten). Außerdem weist dort, wo der Altar geostet
+ist, die Evangelienseite nach Norden hin. Der Norden symbolisiert die
+Finsternis, in die hinein das Licht des Evangeliums leuchten soll (vgl.
+Joh 1,5).<br />
+In feierlichen Messen wird Weihrauch eingelegt. Im levitierten Amt
+bittet der Diakon den Priester um den Segen. Ansonsten erhebt der
+Priester selbst, in der Mitte vor dem Altar stehend, kurz die Augen zum
+Kreuz, senkt sie wieder, legt die gefalteten Hände an den Altar und
+betet tief verneigt:</p>
+</blockquote>
+<!-- Seite 17 -->
+<table>
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Munda cor meum ac lábia mea, omnípotens Deus, qui lábia Isaíæ
+Prophétæ cálculo mundásti ígnito: ita me tua grata miseratióne dignáre
+mundáre, ut sanctum Evangélium tuum digne váleam nuntiáre. Per Christum
+Dóminum nostrum. Amen.</td>
+<td>Reinige mein Herz und meine Lippen, allmächtiger Gott, der Du die
+Lippen des Propheten Isaias mit glühender Kohle gereinigt hast. So
+reinige auch mich in Deinem gnädigen Erbarmen, dass ich Dein heiliges
+Evangelium würdig zu verkünden vermag. Durch Christus, unseren Herrn.
+Amen.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Das folgende Gebet entfällt im Requiem.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 46%" />
+<col style="width: 53%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Iube, Dómine, benedictine.</td>
+<td>Gib, Herr, den Segen.</td>
+</tr>
+<tr class="even">
+<td>Dóminus sit in corde meo et in lábiis meis: ut digne et competénter
+annúntiem Evangélium suum. Amen.</td>
+<td>Der Herr sei in meinem Herzen und auf meinen Lippen, damit ich
+würdig und angemessen sein Evangelium verkünde. Amen.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Im levitierten Amt folgt eine Evangeliumsprozession, und das
+Evangeliar wird beweihräuchert, bevor der Diakon feierlich das
+Evangelium singt.<br />
+Andernfalls singt oder liest der Priester selbst das Evangelium.<br />
+Als Zeichen wacher Bereitschaft erheben sich alle.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 51%" />
+<col style="width: 48%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Dóminus vobíscum.</td>
+<td>℣ Der Herr sei mit euch.</td>
+</tr>
+<tr class="even">
+<td>℟ Et cum spíritu tuo.</td>
+<td>℟ Und mit deinem Geiste.</td>
+</tr>
+<tr class="odd">
+<td>℣ Sequéntia <strong>✠</strong> sancti Evangélii secúndum
+<strong>N.</strong></td>
+<td>℣ Aus <strong>✠</strong> dem heiligen Evangelium nach
+<strong>N</strong>.</td>
+</tr>
+<tr class="even">
+<td>℟ Glória tibi, Dómine.</td>
+<td>℟ Ehre sei Dir, o Herr.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 18 -->
+<h3 id="evangelium">Evangelium</h3>
+<p><strong>⊙ Evangelium</strong> (zu finden beim entsprechenden Tag oder
+Fest)</p>
+<blockquote>
+<p>Nach dem Evangelium lautet die Antwort ℟ Laus tibi, Christe. / Lob
+sei Dir, Christus.</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℟ Laus tibi, Christe.</td>
+<td>℟ Lob sei Dir, Christus.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Währenddessen küsst der Priester ehrfürchtig den Beginn des
+Evangeliums und spricht:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 41%" />
+<col style="width: 58%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Per evangélica dicta deleántur nostra delícta.</td>
+<td>Durch die Worte des Evangeliums mögen getilgt werden unsere
+Sünden.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="predigt">Predigt</h3>
+<blockquote>
+<p>An dieser Stelle kann eine Predigt folgen.</p>
+</blockquote>
+<h3 id="credo">Credo</h3>
+<blockquote>
+<p>Dann betet der Priester, je nach liturgischem Tag, in der Mitte des
+Altares das Credo. Bei den mit <strong>°</strong> gekennzeichneten
+Stellen <strong>neigt man das Haupt</strong> und <strong>bekreuzigt
+sich</strong> beim <strong>✠</strong> am Ende.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Credo in unum <strong>°</strong> Deum,</td>
+<td>Ich glaube an den einen <strong>°</strong> Gott,</td>
+</tr>
+<tr class="even">
+<td>Patrem omnipoténtem,</td>
+<td>den allmächtigen Vater,</td>
+</tr>
+<tr class="odd">
+<td>factórem cæli et terræ,</td>
+<td>Schöpfer des Himmels und der Erde,</td>
+</tr>
+<tr class="even">
+<td>visibílium ómnium, et invisibílium.</td>
+<td>aller sichtbaren und unsichtbaren Dinge.</td>
+</tr>
+<tr class="odd">
+<td>Et in unum Dóminum <strong>°</strong> Iesum Christum,</td>
+<td>Und an den einen Herrn <strong>°</strong> Jesus Christus,</td>
+</tr>
+<tr class="even">
+<td>Fílium Dei unigénitum.</td>
+<td>Gottes eingeborenen Sohn.</td>
+</tr>
+<tr class="odd">
+<td>Et ex Patre natum ante ómnia sǽcula.</td>
+<td>Er ist aus dem Vater geboren vor aller Zeit.</td>
+</tr>
+<tr class="even">
+<td>Deum de Deo,</td>
+<td>Gott von Gott,</td>
+</tr>
+<tr class="odd">
+<td>lumen de lúmine,</td>
+<td>Licht vom Licht,</td>
+</tr>
+<tr class="even">
+<td>Deum verum de Deo vero.</td>
+<td>wahrer Gott vom wahren Gott;</td>
+</tr>
+<tr class="odd">
+<td>Génitum, non factum,</td>
+<td>gezeugt, nicht geschaffen,</td>
+</tr>
+<tr class="even">
+<td>consubstantiálem Patri:</td>
+<td>eines Wesens mit dem Vater;</td>
+</tr>
+<tr class="odd">
+<td>per quem ómnia facta sunt.</td>
+<td>durch ihn ist alles geschaffen.</td>
+</tr>
+<tr class="even">
+<td>Qui propter nos hómines, et propter nostram salútem descéndit de
+cælis.</td>
+<td>Für uns Menschen und um unseres Heiles willen ist er vom Himmel
+herabgestiegen.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Zum folgenden Vers knien alle nieder. Zusätzlich verneigt man am Fest
+Mariä Verkündigung und während der Weihnachtsoktav das Haupt.</p>
+</blockquote>
+<!-- Seite 19 -->
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Et incarnátus est de Spíritu Sancto ex María
+Vírgine:</strong></td>
+<td><strong>Er hat Fleisch angenommen durch den Heiligen Geist aus
+Maria, der Jungfrau,</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Et homo factus est.</strong></td>
+<td><strong>und ist Mensch geworden.</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Crucifíxus étiam pro nobis: sub Póntio Piláto</td>
+<td>Gekreuzigt wurde er sogar für uns; unter Pontius Pilatus</td>
+</tr>
+<tr class="even">
+<td>passus, et sepúltus est.</td>
+<td>hat er den Tod erlitten und ist begraben worden.</td>
+</tr>
+<tr class="odd">
+<td>Et resurréxit tértia die, secúndum Scriptúras.</td>
+<td>Er ist auferstanden am dritten Tage, gemäß der Schrift.</td>
+</tr>
+<tr class="even">
+<td>Et ascéndit in cælum:</td>
+<td>Er ist aufgefahren in den Himmel</td>
+</tr>
+<tr class="odd">
+<td>sedet ad déxteram Patris.</td>
+<td>und sitzt zur Rechten des Vaters.</td>
+</tr>
+<tr class="even">
+<td>Et íterum ventúrus est cum glória</td>
+<td>Er wird wiederkommen in Herrlichkeit,</td>
+</tr>
+<tr class="odd">
+<td>iudicáre vivos et mórtuos:</td>
+<td>Gericht zu halten über Lebende und Tote,</td>
+</tr>
+<tr class="even">
+<td>cuius regni non erit finis.</td>
+<td>und seines Reiches wird kein Ende sein.</td>
+</tr>
+<tr class="odd">
+<td>Et in Spíritum Sanctum,</td>
+<td>Ich glaube an den Heiligen Geist,</td>
+</tr>
+<tr class="even">
+<td>Dóminum, et vivificántem:</td>
+<td>den Herrn und Lebensspender,</td>
+</tr>
+<tr class="odd">
+<td>qui ex Patre, Filióque procédit.</td>
+<td>der vom Vater und vom Sohne ausgeht.</td>
+</tr>
+<tr class="even">
+<td>Qui cum Patre et Fílio simul <strong>°</strong> adorátur et
+conglorificátur:</td>
+<td>Er wird mit dem Vater und dem Sohn zugleich <strong>°</strong>
+angebetet und verherrlicht;</td>
+</tr>
+<tr class="odd">
+<td>qui locútus est per Prophétas.</td>
+<td>er hat gesprochen durch die Propheten.</td>
+</tr>
+<tr class="even">
+<td>Et unam sanctam cathólicam et apostólicam Ecclésiam.</td>
+<td>Ich glaube an die eine, heilige, katholische und apostolische
+Kirche.</td>
+</tr>
+<tr class="odd">
+<td>Confíteor unum baptísma in remissiónem peccatórum.</td>
+<td>Ich bekenne die eine Taufe zur Vergebung der Sünden.</td>
+</tr>
+<tr class="even">
+<td>Et exspécto resurrectiónem mortuórum.</td>
+<td>Ich erwarte die Auferstehung der Toten.</td>
+</tr>
+<tr class="odd">
+<td>Et vitam <strong>✠</strong> ventúri sæculi. Amen.</td>
+<td><strong>✠</strong> Und das Leben der zukünftigen Welt. Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 20 -->
+<h2 id="opfermesse">Opfermesse</h2>
+<h3 id="opferung">Opferung</h3>
+<blockquote>
+<p>Die Opferung verbindet verschiedene Elemente der Zurüstung und
+Darbringung der Gaben, die in das Opfer Christi eingehen sollen, zu
+einer harmonischen Einheit. Ihren ‚Rahmen‘ bildet das einleitende
+<em>Orémus</em>, gemeinsam mit der abschließenden <em>Secret</em>.<br />
+Der Priester küsst den Altar, wendet sich um, breitet beide Arme zum
+Volk hin aus und spricht:</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Dóminus vobíscum.</td>
+<td>℣ Der Herr sei mit euch.</td>
+</tr>
+<tr class="even">
+<td>℟ Et cum spíritu tuo.</td>
+<td>℟ Und mit deinem Geiste.</td>
+</tr>
+<tr class="odd">
+<td>℣ Orémus.</td>
+<td>℣ Lasset uns beten.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="offertorium">Offertorium</h3>
+<blockquote>
+<p>Die Schola singt und der Priester rezitiert die Antiphon zum
+Offertorium.</p>
+</blockquote>
+<p>⊙ <strong>Offertorium</strong> (zu finden beim entsprechenden Tag
+oder Fest)</p>
+<blockquote>
+<p>Im feierlichen Amt trägt nun der Subdiakon den verhüllten Kelch mit
+der Hostie zum Altar. Ihm folgen die Ministranten mit Wasser und
+Wein.</p>
+</blockquote>
+<h3 id="opferung-des-brotes">Opferung des Brotes</h3>
+<blockquote>
+<p>Das Velum wird vom Kelch genommen, wozu die Ministranten ein
+Glockenzeichen geben, um die Aufmerksamkeit der Gläubigen auf die nun
+beginnende Opferhandlung zu lenken.<br />
+Die Hostie auf der Patene und der Wein im Kelch sind in erster Linie die
+Opfergaben der Kirche. Zugleich aber weisen sie über sich hinaus, denn
+sie sind auch Symbol für den opfernden Menschen. Sowohl der
+zelebrierende Priester als auch die versammelten Gläubigen sollen ihr
+eigenes Opfer mit dem Opfer Jesu Christi vereinen, indem sie ihre
+persönliche Hingabe an Gott erneuern und gleichsam sich selbst mit auf
+die Patene legen.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Súscipe, sancte Pater, omnipotens ætérne Deus, hanc immaculátam
+hóstiamtiam, quam ego indígnus fámulus tuus óffero tibi Deo meo vivo et
+vero, pro innumerábilibus peccátis, et offensiónibus, et neglégentiis
+meis, et pro ómnibus circumstántibus, sed et pro ómnibus fidélibus
+christiánis vivis atque defúnctis: ut mihi, et illis profíciat ad
+salútem in vitam ætérnam. Amen.</td>
+<td>Nimm an, heiliger Vater, allmächtiger, ewiger Gott, diese makellose
+Opfergabe, die ich, Dein unwürdiger Diener, Dir, meinem lebendigen und
+wahren Gott, darbringe für meine unzähligen Sünden, Fehler und
+Nachlässigkeiten, für alle Umstehenden und auch für alle lebenden und
+verstorbenen Christgläubigen, damit sie mir und ihnen zum Heil gereiche,
+zum ewigen Leben. Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 21 -->
+<h3 id="vermischung-von-wein-und-wasser">Vermischung von Wein und
+Wasser</h3>
+<blockquote>
+<p>Indem der Priester ein wenig Wasser in den Wein mischt, ahmt er genau
+das nach, was auch Jesus nach damaliger Sitte beim letzten Abendmahl
+getan hat.<br />
+Der Ritus der Vermischung weist wiederum darauf hin, dass das Opfer der
+Umstehenden sich mit dem Opfer Jesu vereinen soll. Ebenso kann er als
+Hinweis auf die Verbindung von göttlicher und menschlicher Natur in
+Jesus Christus gesehen werden, wobei der Wein seine Gottheit und das
+Wasser seine menschliche Natur bedeutet. Schließlich geht es um das
+Geheimnis unserer eigenen Erlösung, denn wie der Tropfen Wasser in den
+Wein, so wird in der Taufe der Mensch gleichsam hineingetaucht in den
+dreifaltigen Gott. Durch die heiligmachende Gnade sind wir mit
+göttlichem Leben erfüllt und „teilhaft göttlicher Natur“ (2 Petr
+1,4).<br />
+Während des folgenden Gebetes macht der Priester ein Kreuzzeichen über
+das Wasser und gibt einen kleinen Teil davon in den Kelch. Das
+Kreuzzeichen unterbleibt im Requiem.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 46%" />
+<col style="width: 53%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Deus <strong>✠</strong>, qui humánæ substántiæ dignitátem
+mirabíliter condidísti, et mirabílius reformásti: da nobis per hujus
+aquæ et vini mystérium ejus divinitátis esse consórtes, qui humanitátis
+nostræ fíeri dignátus est párticeps, Jesus Christus, Fílius tuus,
+Dóminus noster: Qui tecum vivit et regnat in unitáte Spíritus Sancti
+Deus: per ómnia sǽcula sæculórum. Amen.</td>
+<td>Gott <strong>✠</strong>, der Du die Würde der menschlichen Natur
+wunderbar begründet und noch wunderbarer erneuert hast, lass uns durch
+das Geheimnis dieses Wassers und Weines an der Gottheit dessen
+teilhaben, der sich gewürdigt hat, unserer Menschennatur teilhaftig zu
+werden, Jesus Christus, Dein Sohn, unser Herr, der mit Dir lebt und
+herrscht in der Einheit des Heiligen Geistes, Gott, von Ewigkeit zu
+Ewigkeit. Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 22 -->
+<h3 id="opferung-des-kelches">Opferung des Kelches</h3>
+<blockquote>
+<p>Der Priester hält den Kelch empor und opfert ihn auf, indem er mit
+erhobenen Augen spricht:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Offérimus tibi, Dómine, cálicem salútáris, tuam deprecántes
+cleméntiam: ut in conspéctu divínæ maiestátis tuæ, pro nostra et totíus
+mundi salúte, cum odóre suavitátis ascéndat. Amen.</td>
+<td>Wir bringen Dir, Herr, den Kelch des Heiles dar und flehen Deine
+Milde an, dass er zum Angesicht Deiner göttlichen Majestät für unser und
+der ganzen Welt Heil mit süßem Wohlgeruch emporsteige. Amen.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><em>Er stellt den Kelch auf das Korporale und bedeckt ihn mit der
+Palla.</em></p>
+</blockquote>
+<h3 id="selbstaufopferung">Selbstaufopferung</h3>
+<blockquote>
+<p><em>Im folgenden Gebet kommt deutlich der Gedanke des Selbstopfers
+zum Ausdruck. Äußerlich nimmt der Priester eine demütig geneigte Haltung
+ein, während die Kirche ihm das Gebet der drei Jünglinge im Feuerofen in
+den Mund legt.</em> Weil diese jungen Helden sich geweigert hatten, die
+Götzen Babylons anzubeten, ließ man sie in einen glühenden Feuerofen
+werfen, doch mitten in der Feuerglut blieben sie unversehrt und brachten
+unter Lobpreis sich selbst Gott zum Opfer dar (Dan 3, 38-40).</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 45%" />
+<col style="width: 54%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>In spíritu humilitátis et in ánimo contríto suscipiámur a te,
+Dómine: et sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut
+pláceat tibi, Dómine Deus.</td>
+<td>Im Geist der Demut und mit zerkirschtem Herzen mögen wir von Dir
+angenommen werden, Herr, und so geschehe heute unser Opfer vor Deinem
+Angesicht, dass es Dir wohlgefalle, Herr und Gott.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 23 -->
+<h3 id="anrufung-des-heiligen-geistes">Anrufung des Heiligen
+Geistes</h3>
+<blockquote>
+<p>Der Priester richtet sich auf, erhebt die Augen und die Hände und
+segnet dann die Opfergaben, indem er betet:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Veni, sanctificátor omnípotens ætérne Deus: et béne
+<strong>✠</strong> dic hoc sacrifícium, tuo sancto nómine
+præparátum.</td>
+<td>Komm, Heiligmacher, allmächtiger, ewiger Gott, und segne
+<strong>✠</strong> dieses Opfer, das Deinem heiligen Namen bereitet
+ist.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p>Im feierlichen Amt werden nun zunächst die Opfergaben, dann der
+Altar, der Priester, der Klerus und schließlich die Gläubigen
+beweihräuchert. Während der Priester die Weihrauchkörner auf die
+glühende Kohle legt, betet er:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Per intercessiónem beáti Michaélis Archángeli, stántis a dextris
+altáris incénsi, et ómnium electórum suórum, incénsium istud dignétur
+Dóminus bene <strong>✠</strong> dícere, et in odórem suavitátis
+accípere. Per Christum, Dóminum nostrum. Amen.</td>
+<td>Auf die Fürsprache des heiligen Erzengels Michael, der zur Rechten
+des Rauchopferaltares steht, und all seiner Erwählten möge der Herr
+diesen Weihrauch <strong>✠</strong> segnen und ihn als lieblichen
+Wohlgeruch annehmen. Durch Christus, unseren Herrn. Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 24 -->
+<blockquote>
+<p>Nun erhebt der Priester das Rauchfass zu genau festgelegten kreuz-
+und kreisförmigen Schwingungen über Kelch und Hostie, wodurch ihre
+Aussonderung und Bestimmung zur Opfergabe zum Ausdruck gebracht wird.
+Einen ähnlichen Ritus gab es bereits im Alten Testament (Ex 29, 24
+f.).</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 46%" />
+<col style="width: 53%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Incénsum istud a te benedíctum ascéndat ad te, Dómine: et descéndat
+super nos misericórdia tua.</td>
+<td>Dieser von Dir gesegnete Weihrauch steige empor zu Dir, Herr, und es
+steige auf uns herab Deine Barmherzigkeit.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Während der Beweihräucherung des Altares betet er:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 46%" />
+<col style="width: 53%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dirigátur, Dómine, orátio mea, sicut incénsum, in conspéctu tuo:
+elevátio mánuum meárum sacrifícium vespertínum. Pone, Dómine, custódiam
+ori meo, et óstium circumstántiæ lábiis meis: ut non declínet cor meum
+in verba malítiæ, ad excusándas excusatiónes in peccátis.</td>
+<td>Mein Gebet, Herr, werde wie Weihrauch vor Dein Angesicht gelenkt,
+das Erheben meiner Hände sei vor Dir wie ein Abendopfer. Stelle, Herr,
+eine Wache an meinen Mund und gib ein schützendes Tor meinen Lippen,
+damit mein Herz nicht abgleite in Worte der Bosheit, um sich in Sünden
+unter Vorwänden zu rechtfertigen.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Bei der Rückgabe des Rauchfasses spricht er:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Accéndat in nobis Dóminus ignem sui amóris, et flammam ætérnæ
+caritátis. Amen.</td>
+<td>Es entzünde in uns der Herr das Feuer seiner Liebe und die Flamme
+ewiger Hingabe. Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 25 -->
+<h3 id="haendewaschung">Händewaschung</h3>
+<blockquote>
+<p>Nun reinigt der Priester insbesondere noch einmal die vier
+Fingerspitzen, mit denen er bald den Leib des Herrn berühren wird (falls
+der Altar aber inzensiert wurde, die Hände ganz), und rezitiert
+dazu:</p>
+</blockquote>
+<p><em>Psalm 25, 6–12</em></p>
+<table>
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lavábo inter innocéntes manus meas: et circúmdabo altáre tuum,
+Dómine:</td>
+<td>Unter Unschuldigen will ich meine Hände waschen und Deinen Altar
+umschreiten, o Herr,</td>
+</tr>
+<tr class="even">
+<td>Ut áudiam vocem laudis, et enárrem univérsa mirabília tua.</td>
+<td>um die Stimme des Lobes zu hören und all Deine Wunder zu
+erzählen.</td>
+</tr>
+<tr class="odd">
+<td>Dómine, diléxi decórem domus tuæ et locum habitatiónis glóriæ
+tuæ.</td>
+<td>Ich liebe, Herr, die Schönheit Deines Hauses und den Wohnort Deiner
+Herrlichkeit.</td>
+</tr>
+<tr class="even">
+<td>Ne perdas cum ímpiis, Deus, ánimam meam, et cum viris sánguinum
+vitam meam:</td>
+<td>Verdirb nicht mit den Frevlern, Gott, meine Seele und mit Männern
+voller Blutschuld mein Leben,</td>
+</tr>
+<tr class="odd">
+<td>In quorum mánibus iniquitátes sunt: déxtera eórum repléta est
+munéribus.</td>
+<td>in deren Händen Unrecht ist, ihre Rechte aber ist voll von
+Geschenken.</td>
+</tr>
+<tr class="even">
+<td>Ego autem in innocéntia mea ingréssus sum: rédime me et miserére
+mei.</td>
+<td>Ich aber bin in meiner Unschuld gewandelt, erlöse mich und erbarme
+Dich meiner.</td>
+</tr>
+<tr class="odd">
+<td>Pes meus stetit in dirécto: in ecclésiis benedícam te, Dómine.</td>
+<td>Mein Fuß steht auf geradem Weg, in den Versammlungen will ich Dich
+loben, Herr.</td>
+</tr>
+<tr class="even">
+<td>Glória Patri, et Fílio, et Spíritui Sancto.</td>
+<td>Ehre sei dem Vater und dem Sohn und dem Heiligen Geist.</td>
+</tr>
+<tr class="odd">
+<td>Sicut erat in princípio, et nunc, et semper: et in sǽcula sæculórum.
+Amen.</td>
+<td>Wie es war im Anfang, so auch jetzt und allezeit und in Ewigkeit.
+Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 26 -->
+<h3 id="aufopferung-an-die-allerheiligste-dreifaltigkeit">Aufopferung an
+die Allerheiligste Dreifaltigkeit</h3>
+<blockquote>
+<p>In der Mitte des Altares erhebt der Priester die Augen zum Kreuz,
+senkt sie wieder, legt in leicht verbeugter Haltung die gefalteten Hände
+auf den Altar und spricht:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 42%" />
+<col style="width: 57%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Súscipe, sancta Trínitas, hanc oblatiónem, quam tibi offérimus ob
+memóriam passiónis, resurrectiónis et ascensiónis Iesu Christi, Dómini
+nostri:</td>
+<td>Nimm an, heilige Dreifaltigkeit, diese Opfergabe, die wir Dir
+darbringen zum Gedächtnis des Leidens, der Auferstehung und der
+Himmelfahrt unseres Herrn Jesus Christus</td>
+</tr>
+<tr class="even">
+<td>et in honórem beátæ Maríæ semper Vírginis, et beáti Ioánnis Baptístæ
+et sanctórum Apostolórum Petri et Pauli, et istórum et ómnium
+Sanctórum:</td>
+<td>und zu Ehren der seligen immerwährenden Jungfrau Maria, des heiligen
+Johannes des Täufers, der heiligen Apostel Petrus und Paulus sowie
+dieser <em>(deren Reliquien im Altar ruhen)</em> und aller
+Heiligen,</td>
+</tr>
+<tr class="odd">
+<td>ut illis profíciat ad honórem, nobis autem ad salútem:</td>
+<td>damit sie ihnen zur Ehre, uns aber zum Heil gereiche</td>
+</tr>
+<tr class="even">
+<td>et illi pro nobis intercédere dignéntur in cælis, quorum memóriam
+ágimus in terris.</td>
+<td>und jene im Himmel unsere Fürsprecher seien, deren Gedächtnis wir
+auf Erden begehen.</td>
+</tr>
+<tr class="odd">
+<td>Per eúndem Christum, Dóminum nostrum. Amen.</td>
+<td>Durch ihn, Christus, unseren Herrn. Amen.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="bitte-an-die-glaeubigen">Bitte an die Gläubigen</h3>
+<blockquote>
+<p>Der Priester küsst den Altar und wendet sich ein letztes Mal dem Volk
+zu, bevor er dann endgültig das Innerste des Heiligtums betritt, um –
+wie Moses – mit Gott ganz allein zu sein.<br />
+Durch die Worte <em>„mein und euer Opfer“</em> wird deutlich, dass die
+tätige Teilnahme der Gläubigen in einem wirklichen Mitopfern besteht und
+dass Priester und Volk in heiliger Opfergemeinschaft verbunden
+sind,<br />
+dass der eigentliche eucharistische Opferakt aber allein durch den
+Priester vollzogen wird, dem sich die Gläubigen anschließen.</p>
+</blockquote>
+<!-- Seite 27 -->
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Oráte, fratres: ut meum ac vestrum sacrifícium acceptábile fiat
+apud Deum Patrem omnipoténtem.</td>
+<td>℣ Betet, Brüder, dass mein und euer Opfer wohlgefällig werde bei
+Gott, dem allmächtigen Vater.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Die Altardiener antworten:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 52%" />
+<col style="width: 47%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℟ Súscipiat Dóminus sacrifícium de mánibus tuis ad laudem et glóriam
+nóminis sui, ad utilitátem quoque nostram, totiúsque Ecclésiæ suæ
+sanctæ.</td>
+<td>℟ Der Herr nehme das Opfer an aus deinen Händen zum Lob und Ruhme
+seines Namens, zum Segen für uns und seine ganze heilige Kirche.</td>
+</tr>
+<tr class="even">
+<td>℣ Amen.</td>
+<td>℣ Amen.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="secret">Secret</h3>
+<blockquote>
+<p>Zum Abschluss der Opferung betet der Priester still die
+<em>Secret</em>.</p>
+</blockquote>
+<p><strong>⊙ Secret</strong> <em>(zu finden beim entsprechenden Tag oder
+Fest)</em></p>
+<blockquote>
+<p>Den Abschluss der <em>Secret</em> singt oder spricht der Priester
+laut und leitet damit zugleich den Hauptteil der hl. Messe ein:</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Per ómnia sǽcula sæculórum.</td>
+<td>℣ Von Ewigkeit zu Ewigkeit.</td>
+</tr>
+<tr class="even">
+<td>℟ Amen.</td>
+<td>℟ Amen.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="wandlung">Wandlung</h3>
+<blockquote>
+<p>Nun folgt das Herzstück der hl. Messe, die Konsekration der
+eucharistischen Gaben, die Wesensverwandlung von Brot und Wein.<br />
+In ihr setzt Jesus selbst durch den Priester auf geheimnisvolle Weise
+sein Kreuzesopfer sakramental gegenwärtig,<br />
+und die Kirche stellt es opfernd dem Vater vor.<br />
+Diesem unfassbar großen Geheimnis wollen wir uns in großer Ehrfurcht
+nahen!</p>
+</blockquote>
+<!-- Seite 28 -->
+<h2 id="präfation">Präfation</h2>
+<blockquote>
+<p>Die Präfation ist ein feierlicher Aufgesang zum Kanon. Im Zentrum des
+einleitenden Dialogs stehen die beiden Aufforderungen <em>sursum
+corda</em> und <em>grátias agámus</em>. Mit zu Gott erhobenem Herzen und
+in der Gesinnung tiefster Dankbarkeit treten wir mit dem Priester in das
+Opfer Jesu Christi ein und vereinigen unseren Lobpreis mit jenem der
+Engel.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 45%" />
+<col style="width: 54%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Dóminus vobíscum.</td>
+<td>℣ Der Herr sei mit euch.</td>
+</tr>
+<tr class="even">
+<td>℟ Et cum spíritu tuo.</td>
+<td>℟ Und mit deinem Geiste.</td>
+</tr>
+<tr class="odd">
+<td>℣ Sursum corda.</td>
+<td>℣ Erhebet die Herzen.</td>
+</tr>
+<tr class="even">
+<td>℟ Habémus ad Dóminum.</td>
+<td>℟ Wir haben sie beim Herrn.</td>
+</tr>
+<tr class="odd">
+<td>℣ Grátias agámus Dómino, Deo nostro.</td>
+<td>℣ Lasset uns danken dem Herrn, unserem Gott.</td>
+</tr>
+<tr class="even">
+<td>℟ Dignum et iustum est.</td>
+<td>℟ Das ist würdig und recht.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>An Tagen, die keine eigene Präfation haben, wird die gewöhnliche
+Präfation (S. 48) gebetet, an Sonntagen nach Epiphanie und Pfingsten die
+<strong>Präfation von der Allerheiligsten Dreifaltigkeit</strong> (S.
+37).</p>
+<p>Die eigenen Präfationen sind:<br />
+- S. 29 für die Adventszeit<br />
+- S. 30 für die Weihnachtszeit<br />
+- S. 30 für die Zeit von Epiphanie<br />
+- S. 31 für die Fastenzeit<br />
+- S. 32 für die Passionszeit (und in Messen vom Heiligen Kreuz)<br />
+- S. 32 für die Osterzeit<br />
+- S. 33 für das Fest Christi Himmelfahrt<br />
+- S. 34 in Messen zu Ehren des Heiligsten Herzens Jesu<br />
+- S. 35 in Messen zu Ehren Christi, des Königs<br />
+- S. 36 in Messen zu Ehren des Allerheiligsten Altarsakramentes<br />
+- S. 37 in Messen zu Ehren des Heiligen Geistes<br />
+- S. 38 in Messen zu Ehren der Allerheiligsten Dreifaltigkeit<br />
+- S. 39 in Messen zu Ehren der allerseligsten Jungfrau Maria<br />
+- S. 40 in Messen zu Ehren des heiligen Joseph<br />
+- S. 41 in Messen zu Ehren der heiligen Apostel<br />
+- S. 42 in Messen zu Ehren der heiligen Engel<br />
+- S. 42 in Messen zu Ehren des heiligen Johannes des Täufers<br />
+- S. 43 in Messen zu Ehren heiliger Märtyrer<br />
+- S. 44 in Messen zu Ehren von Heiligen und Patronen<br />
+- S. 46 in Messen zur Kirchweihe<br />
+- S. 47 Hochzeitspräfation<br />
+- S. 48 gewöhnliche Präfation<br />
+- S. 49 in Messen für die Verstorbenen</p>
+<p>Danach jeweils weiter auf Seite 50</p>
+</blockquote>
+<!-- Seite 50 -->
+<h3 id="sanctus">Sanctus</h3>
+<blockquote>
+<p>Die erste Hälfte des <em>Sanctus</em> ist der Berufungsvision des
+Propheten Isaias entnommen (Is 6, 1–4). Darin huldigen die Engel des
+Himmels dem dreifaltigen Gott. Die zweite Hälfte erinnert an den Einzug
+Jesu in Jerusalem am Palmsonntag (Mt 21, 9).<br />
+Der Priester betet es in leicht verbeugter Haltung und
+<strong>bekreuzigt sich</strong> beim <strong>✠</strong> am Ende.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sanctus, Sanctus, Sanctus Dóminus, Deus Sábaoth.</td>
+<td>Heilig, Heilig, Heilig, Herr, Gott der Heerscharen.</td>
+</tr>
+<tr class="even">
+<td>Pleni sunt cæli et terra glória tua.</td>
+<td>Himmel und Erde sind erfüllt von Deiner Herrlichkeit.</td>
+</tr>
+<tr class="odd">
+<td>Hosánna in excélsis.</td>
+<td>Hosanna in der Höhe!</td>
+</tr>
+<tr class="even">
+<td><strong>✠</strong> Benedíctus, qui venit in nómine Dómini.</td>
+<td><strong>✠</strong> Hochgelobt sei, der da kommt im Namen des
+Herrn!</td>
+</tr>
+<tr class="odd">
+<td>Hosánna in excélsis.</td>
+<td>Hosanna in der Höhe!</td>
+</tr>
+</tbody>
+</table>
+<h2 id="messkanon">Messkanon</h2>
+<blockquote>
+<p>Über das eucharistische Hochgebet, den römischen Messkanon, sagt das
+Konzil von Trient:<br />
+<em>„Das Heilige muss heilig verwaltet werden. Da es nun nichts
+Heiligeres gibt als dieses Opfer, so hat die katholische Kirche, um
+würdig und ehrfurchtsvoll zu opfern und zu empfangen, seit vielen
+Jahrhunderten den heiligen Kanon eingeführt. Er ist frei von jedem
+Irrtum und enthält nichts, was nicht ganz und gar Heiligkeit und
+Frömmigkeit atmet und die Herzen der Opfernden zu Gott
+emporrichtet.“</em> (22. Sitzung [1562], 4. Kapitel)</p>
+<p>Der Kanon wird in ehrfurchtsvoller Stille vollzogen. Diese Stille
+gleicht einem Schleier, der das Heilige birgt und schützt. Sie drückt
+Demut aus, denn vor dem, was hier geschieht, muss der Mensch verstummen
+(vgl. Hab 2, 20). Wie Gott sich dem Propheten Elias auf dem Sinai im
+sanften Säuseln geoffenbart hat (1 Kön 19, 11–13), so vollzogen sich
+auch die Menschwerdung, die Geburt und die Auferstehung Jesu in heiliger
+Stille.<br />
+Die Kanonstille lädt die Gläubigen ein, betend „nach innen“ zu gehen und
+sich kraft ihrer in der Taufe erworbenen Vollmacht als Mitopfernde mit
+dem opfernden Priester zu vereinen.</p>
+</blockquote>
+<!-- Seite 51 -->
+<h3 id="te-igitur">Te igitur</h3>
+<blockquote>
+<p>Der Priester erhebt Hände und Augen, beugt sich dann bis zum Altar
+nieder, küsst ihn und zeichnet drei Kreuzzeichen über die
+Opfergaben.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Te igitur, clementíssime Pater, per Iesum Christum, Fílium tuum,
+Dóminum nostrum, súpplices rogámus ac pétimus, uti accépta hábeas et
+benedícas,</td>
+<td>Dich also, mildreichster Vater, bitten wir demütig und flehen zu Dir
+durch Jesus Christus, Deinen Sohn, unseren Herrn, dass Du annehmen und
+segnen wollest</td>
+</tr>
+<tr class="even">
+<td>hæc <strong>✠</strong> dona,</td>
+<td>diese <strong>✠</strong> Gaben,</td>
+</tr>
+<tr class="odd">
+<td>hæc <strong>✠</strong> múnera,</td>
+<td>diese <strong>✠</strong> Geschenke,</td>
+</tr>
+<tr class="even">
+<td>hæc <strong>✠</strong> sancta sacrifícia illibáta.</td>
+<td>diese <strong>✠</strong> heiligen und makellosen Opfergaben.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="in-primis">In primis</h3>
+<blockquote>
+<p>Nun beruft sich der Priester auf die Gemeinschaft der Kirche und
+betet für sie.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>In primis, quæ tibi offérimus pro Ecclésia tua sancta
+cathólica:</td>
+<td>Vor allem bringen wir sie Dir dar für Deine heilige katholische
+Kirche,</td>
+</tr>
+<tr class="even">
+<td>quam pacificáre, custodíre, adunáre et régere dignéris toto orbe
+terrárum:</td>
+<td>die Du befrieden, behüten, einen und leiten wollest auf dem ganzen
+Erdkreis,</td>
+</tr>
+<tr class="odd">
+<td>una cum fámulo tuo Papa nostro <strong>N.</strong></td>
+<td>in Einheit mit Deinem Diener, unserem Papst
+<strong>N.</strong>,</td>
+</tr>
+<tr class="even">
+<td>et Antístite nostro <strong>N.</strong></td>
+<td>und unserem Bischof <strong>N.</strong></td>
+</tr>
+<tr class="odd">
+<td>et ómnibus orthodóxis, atque cathólicæ et apostólicæ fídei
+cultóribus.</td>
+<td>und mit allen rechtgläubigen Förderern des katholischen und
+apostolischen Glaubens.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 52 -->
+<h3 id="memento-für-die-lebenden">Memento für die Lebenden</h3>
+<blockquote>
+<p>Im folgenden Gebet, bei dem der Priester kurz innehält, ist
+bemerkenswert, dass die anwesenden Gläubigen als solche bezeichnet
+werden, für die geopfert wird und die im Glauben und in liebender
+Hingabe auch selber opfern.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Meménto, Dómine, famulórum famulárumque tuárum <strong>N.</strong>
+et <strong>N.</strong></td>
+<td>Gedenke, Herr, Deiner Diener und Dienerinnen <strong>N.</strong> und
+<strong>N.</strong></td>
+</tr>
+<tr class="even">
+<td>et ómnium circumstántium, quorum tibi fides cógnita est et nota
+devótio,</td>
+<td>und aller Umstehenden, deren Glauben und Hingabe Du kennst</td>
+</tr>
+<tr class="odd">
+<td>pro quibus tibi offérimus:</td>
+<td>und für die wir dieses Opfer darbringen.</td>
+</tr>
+<tr class="even">
+<td>vel qui tibi ófferunt hoc sacrifícium laudis,</td>
+<td>Doch auch sie selber bringen Dir dieses Opfer des Lobes dar</td>
+</tr>
+<tr class="odd">
+<td>pro se suísque ómnibus:</td>
+<td>für sich und für all die Ihrigen,</td>
+</tr>
+<tr class="even">
+<td>pro redemptióne animárum suárum,</td>
+<td>für die Rettung ihrer Seelen,</td>
+</tr>
+<tr class="odd">
+<td>pro spe salútis et incolumitátis suæ:</td>
+<td>für die Hoffnung auf Heil und Wohlfahrt.</td>
+</tr>
+<tr class="even">
+<td>tíbiqué reddunt vota sua ætérno Deo, vivo et vero.</td>
+<td>Dir, dem ewigen, lebendigen und wahren Gott, erfüllen sie ihre
+Gelübde.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="communicantes">Communicantes</h3>
+<blockquote>
+<p>Dieses Gebet, das sich auf die Gemeinschaft mit der triumphierenden
+Kirche im Himmel beruft, hat zu Weihnachten, Epiphanie, Gründonnerstag,
+Ostern, Christi Himmelfahrt und Pfingsten jeweils einen eigenen
+Anfang.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 32%" />
+<col style="width: 67%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Communicántes, et memóriam venerántes,</td>
+<td>Wir stellen uns in Gemeinschaft</td>
+</tr>
+<tr class="even">
+<td>in primis glóriosæ semper Vírginis Maríæ,</td>
+<td>und vollziehen in Ehrfurcht das Gedächtnis vor allem</td>
+</tr>
+<tr class="odd">
+<td>Genetrícis Dei et Dómini nostri Iesu Christi: ✝</td>
+<td>der glorreichen immerwährenden Jungfrau Maria, der Mutter unseres
+Gottes und Herrn Jesus Christus, ✝</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>An dieser Stelle wird jeweils fortgefahren:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>✝ sed et beáti Ioseph, eiúsdem Vírginis Sponsi,</td>
+<td>✝ aber auch des heiligen Joseph, des Bräutigams dieser
+Jungfrau,</td>
+</tr>
+<tr class="even">
+<td>et beatorum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ,
+Iacóbi, Ioánnis, Thomæ,</td>
+<td>sowie Deiner heiligen Apostel und Märtyrer Petrus und Paulus,
+Andreas, Jakobus, Johannes, Thomas,</td>
+</tr>
+<tr class="odd">
+<td>Iacóbi, Philíppi, Bartholomæi, Matthæi, Simónis et Thaddæi:</td>
+<td>Jakobus, Philippus, Bartholomäus, Matthäus, Simon und Thaddäus,</td>
+</tr>
+<tr class="even">
+<td>Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii,
+Chrysógoni, Ioánnis et Pauli,</td>
+<td>Linus, Cletus, Clemens, Xystus, Cornelius, Cyprianus, Laurentius,
+Chrysogonus, Johannes und Paulus,</td>
+</tr>
+<tr class="odd">
+<td>Cosmæ et Damiáni:</td>
+<td>Kosmas und Damian</td>
+</tr>
+<tr class="even">
+<td>et ómnium Sanctórum tuórum: quorum méritis precibúsque
+concédas,</td>
+<td>und aller Deiner Heiligen. Auf ihre Verdienste und ihre Fürsprache
+hin gewähre,</td>
+</tr>
+<tr class="odd">
+<td>ut in ómnibus protectiónis tuæ muniámur auxílio.</td>
+<td>dass wir in allem durch die Hilfe Deines Schutzes gesichert
+seien.</td>
+</tr>
+<tr class="even">
+<td>Per eúndem Christum, Dóminum nostrum. Amen.</td>
+<td>Durch ihn, Christus, unseren Herrn. Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 55 -->
+<h3 id="hanc-igitur">Hanc igitur</h3>
+<blockquote>
+<p>Das folgende Gebet hat am Gründonnerstag, an Ostern und Pfingsten
+(siehe unten) und in der Messe bei der Weihe eines Bischofs eine eigene
+Form. Während der Priester die Hände über die Gaben ausbreitet, wird mit
+der Altarglocke ein Zeichen gegeben. Nun steht die heilige Wandlung
+unmittelbar bevor.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 49%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hanc ígitur oblatiónem servitútis nostræ,</td>
+<td>Dieses Opfer unseres Dienstes</td>
+</tr>
+<tr class="even">
+<td>sed et cunctæ famíliæ tuæ, quǽsumus, Dómine, ut placátus accípias:
+<strong>✝</strong></td>
+<td>und Deiner ganzen Familie nimm denn, so bitten wir, Herr, gnädig an.
+<strong>✝</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 46%" />
+<col style="width: 53%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>✝</strong> diésque nostros in tua pace dispónas,</td>
+<td><strong>✝</strong> Ordne unsere Tage in Deinem Frieden</td>
+</tr>
+<tr class="even">
+<td>atque ab ætérna damnatióne nos éripe,</td>
+<td>und gebiete, dass wir der ewigen Verdammnis entrissen</td>
+</tr>
+<tr class="odd">
+<td>et in electórum tuórum iúbeas grege numerári.</td>
+<td>und der Schar Deiner Auserwählten zugezählt werden.</td>
+</tr>
+<tr class="even">
+<td>Per Christum, Dóminum nostrum. Amen.</td>
+<td>Durch Christus, unseren Herrn. Amen.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="quam-oblationem">Quam oblationem</h3>
+<blockquote>
+<p>Noch einmal bittet der Priester Gott um die Verwandlung der
+Opfergaben.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Quam oblatiónem tu, Deus, in ómnibus,</td>
+<td>Diese Opfergabe mache Du, o Gott, in jeder Hinsicht,</td>
+</tr>
+<tr class="even">
+<td>quǽsumus,</td>
+<td>so bitten wir, zu einer</td>
+</tr>
+<tr class="odd">
+<td>bene <strong>✠</strong> díctam,</td>
+<td><strong>✠</strong> gesegneten,</td>
+</tr>
+<tr class="even">
+<td>adscrí <strong>✠</strong> ptam,</td>
+<td><strong>✠</strong> eingetragenen,</td>
+</tr>
+<tr class="odd">
+<td>ra <strong>✠</strong> tam,</td>
+<td><strong>✠</strong> gültigen,</td>
+</tr>
+<tr class="even">
+<td>rationábilem,</td>
+<td>vernunftgemäßen und</td>
+</tr>
+<tr class="odd">
+<td>acceptabílemque fácere dignéris,</td>
+<td>annehmbaren</td>
+</tr>
+<tr class="even">
+<td>ut nobis Cor <strong>✠</strong> pus et Sán <strong>✠</strong> guis
+fiat dilectíssimi Fílii tui, Dómini nostri Iesu Christi.</td>
+<td>damit sie uns werde <strong>✠</strong> Leib und <strong>✠</strong>
+Blut Deines vielgeliebten Sohnes, unseres Herrn Jesus Christus.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 56 -->
+<h3 id="verwandlung-von-brot-und-wein">Verwandlung von Brot und
+Wein</h3>
+<blockquote>
+<p>Alles Bisherige diente zur Vorbereitung auf das Große, das jetzt
+geschieht. Zum Zeichen dafür, dass Christus selbst im Priester
+gegenwärtig ist, um sein Opfer zu vergegenwärtigen, berühren die
+Altardiener während der Wandlung den Saum des Messgewandes (vgl. Mk
+6,56).<br />
+Wem immer es möglich ist, der wird nun in Ehrfurcht niederknien.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Qui prídie quam paterétur, accépit panem in sanctas ac venerábiles
+manus suas,</td>
+<td>Dieser nahm am Abend, bevor er litt, Brot in seine heiligen und
+ehrwürdigen Hände,</td>
+</tr>
+<tr class="even">
+<td>et elevátis óculis in cælum ad te Deum, Patrem suum
+omnipoténtem,</td>
+<td>und indem er mit zum Himmel, zu Dir, Gott, seinem allmächtigen
+Vater, erhobenen Augen</td>
+</tr>
+<tr class="odd">
+<td>tibi grátias agens, bene <strong>✠</strong> dixit, fregit, deditque
+discípulis suis,</td>
+<td>Dir Dank sagte, seg <strong>✠</strong> nete er es, brach es und gab
+es seinen Jüngern</td>
+</tr>
+<tr class="even">
+<td>dicens: Accípite, et manducáte ex hoc omnes.</td>
+<td>mit den Worten: Nehmet hin und esset alle davon,</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Lateinisch</th>
+<th style="text-align: center;">Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><strong>Hoc est enim</strong></td>
+<td style="text-align: center;"><strong>denn das</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><strong>Corpus meum.</strong></td>
+<td style="text-align: center;"><strong>ist mein Leib.</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Sogleich, nach diesen Worten kniet sich der Priester nieder und betet
+den Leib des Herrn an. Dann zeigt er IHN hoch erhoben dem Volk.<br />
+Aus Ehrfurcht vor dem Allerheiligsten hält der Priester die vier Finger,
+mit denen er die heilige Hostie berührt hat, von nun an beisammen.</p>
+</blockquote>
+<!-- Seite 57 -->
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Símili modo postquam cenátum est, accípiens et hunc præclárum
+Cálicem</td>
+<td>In gleicher Weise nahm er nach dem Mahl auch diesen erhabenen
+Kelch</td>
+</tr>
+<tr class="even">
+<td>in sanctas ac venerábiles manus suas:</td>
+<td>in seine heiligen und ehrwürdigen Hände,</td>
+</tr>
+<tr class="odd">
+<td>item tibi grátias agens, bene <strong>✠</strong> dixit,</td>
+<td>und Dir ebenso Dank sagend, seg <strong>✠</strong> nete er ihn</td>
+</tr>
+<tr class="even">
+<td>deditque discípulis suis, dicens: Accípite, et bíbite ex eo
+omnes.</td>
+<td>und gab ihn seinen Jüngern mit den Worten: Nehmet hin und trinket
+alle daraus,</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Lateinisch</th>
+<th style="text-align: center;">Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><strong>Hoc est enim Calix Sánguinis
+mei,</strong></td>
+<td style="text-align: center;"><strong>denn das ist der Kelch meines
+Blutes,</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><strong>novi et ætérni
+testaménti:</strong></td>
+<td style="text-align: center;"><strong>des neuen und ewigen
+Bundes</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><strong>mystérium fídei:</strong></td>
+<td style="text-align: center;"><strong>– Geheimnis des Glaubens
+–,</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><strong>qui pro vobis et pro multis
+effundétur in remissiónem peccatórum.</strong></td>
+<td style="text-align: center;"><strong>das für euch und für viele
+vergossen wird zur Vergebung der Sünden.</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 52%" />
+<col style="width: 47%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hæc quotiescúmque fecéritis, in mei memóriam faciétis.</td>
+<td>Sooft ihr dies tut, tut es zu meinem Gedächtnis.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Auch das Kostbare Blut betet der Priester an und zeigt den Kelch dem
+Volk.<br />
+Durch die eucharistische Wesensverwandlung
+(<em>Transsubstantiation</em>) wurde das innere Wesen, nicht die äußere
+Gestalt, von Brot und Wein verwandelt. <em>Wir bekennen, dass nun unter
+den eucharistischen Gestalten Jesus Christus selbst mit Fleisch und
+Blut, mit Gottheit und Menschheit wahrhaft, wirklich und wesentlich
+zugegen ist.</em><br />
+Nach dem Vorbild Jesu wurde die heilige Wandlung in zwei Teilen
+vollzogen, um durch die getrennte Gegenwart seines heiligen Leibes und
+seines kostbaren Blutes auf mystische Weise seinen Tod am Kreuz
+darzustellen.</p>
+</blockquote>
+<!-- Seite 58 -->
+<h3 id="unde-et-memores">Unde et memores</h3>
+<blockquote>
+<p>Die folgenden beiden Gebete spricht der Priester mit erhobenen und
+ausgebreiteten Händen, in der Haltung der „Orante“.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 38%" />
+<col style="width: 61%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Unde et mémores, Dómine, nos servi tui,</td>
+<td>Indem wir nun das Gedächtnis vollziehen, Herr, wir, Deine
+Diener,</td>
+</tr>
+<tr class="even">
+<td>sed et plebs tua sancta, eiusdem Christi Fílii tui, Dómini
+nostri,</td>
+<td>aber auch Dein heiliges Volk, des so seligen Leidens,</td>
+</tr>
+<tr class="odd">
+<td>tam beátæ passiónis, nec non et ab ínferis resurrectiónis,</td>
+<td>der Auferstehung von den Toten</td>
+</tr>
+<tr class="even">
+<td>sed et in cælos gloriósæ ascensiónis:</td>
+<td>und der glorreichen Himmelfahrt Deines Sohnes,</td>
+</tr>
+<tr class="odd">
+<td>offérimus præcláræ maiestáti tuæ de tuis donis ac datis,</td>
+<td>unseres Herrn Jesus Christus, bringen wir Deiner erhabenen
+Majestät</td>
+</tr>
+<tr class="even">
+<td>hóstiam <strong>✠</strong> puram, hóstiam <strong>✠</strong>
+sanctam, hóstiam <strong>✠</strong> immaculátam,</td>
+<td>von Deinen Geschenken und Gaben ein reines <strong>✠</strong> Opfer,
+ein heiliges <strong>✠</strong> Opfer, ein makelloses <strong>✠</strong>
+Opfer dar,</td>
+</tr>
+<tr class="odd">
+<td>Panem <strong>✠</strong> sanctum vitæ ætérnæ, et Cálicem
+<strong>✠</strong> salútis perpétuæ.</td>
+<td>das heilige <strong>✠</strong> Brot des ewigen Lebens und den
+<strong>✠</strong> Kelch des immerwährenden Heiles.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="supra-quæ">Supra quæ</h3>
+<blockquote>
+<p>Das Gebet erinnert an die heilsgeschichtlichen Zusammenhänge vom
+ersten Opfer des Abel über die Opfer Abrahams und Melchisedechs bis hin
+zu deren Erfüllung im Kreuzesopfer Jesu.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 45%" />
+<col style="width: 54%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Supra quæ propítio ac seréno vultu respícere dignéris:</td>
+<td>Darauf mögest Du mit gnädigem und huldvollem Angesicht schauen</td>
+</tr>
+<tr class="even">
+<td>et accépta habére, sicut accépta habére dignátus es múnera púeri tui
+iusti Abel,</td>
+<td>und es wohl annehmen, wie Du wohlgefällig angenommen hast die Gaben
+Deines gerechten Dieners Abel,</td>
+</tr>
+<tr class="odd">
+<td>et sacrifícium patriárchæ nostri Abrahæ:</td>
+<td>das Opfer unseres Patriarchen Abraham</td>
+</tr>
+<tr class="even">
+<td>et quod tibi obtulit summus sacérdos tuus Melchísedech,</td>
+<td>und was Dein Hoherpriester Melchisedech Dir dargebracht hat,</td>
+</tr>
+<tr class="odd">
+<td>sanctum sacrifícium, immaculátam hóstiam.</td>
+<td>ein heiliges Opfer, eine unbefleckte Opfergabe.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 59 -->
+<h3 id="supplices-te-rogamus">Supplices te rogamus</h3>
+<blockquote>
+<p>Der Priester betet tief verbeugt, küsst dann den Altar und macht über
+die heiligen Gestalten und auch über sich selbst das Kreuzzeichen.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 42%" />
+<col style="width: 57%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Súpplices te rogámus, Omnípotens Deus:</td>
+<td>Demütig flehend bitten wir Dich, allmächtiger Gott:</td>
+</tr>
+<tr class="even">
+<td>iube hæc perférri per manus sancti Angeli tui</td>
+<td>Lass dies durch die Hände Deines heiligen Engels</td>
+</tr>
+<tr class="odd">
+<td>in sublíme altáre tuum, in conspéctu divínæ maiestátis tuæ:</td>
+<td>zu Deinem himmlischen Altar gelangen, vor das Angesicht Deiner
+göttlichen Majestät,</td>
+</tr>
+<tr class="even">
+<td>ut, quotquot ex hac altáris participatióne</td>
+<td>damit wir alle, die wir durch diese Teilnahme am Altar</td>
+</tr>
+<tr class="odd">
+<td>sacrosánctum Fílii tui Cor <strong>✠</strong> pus et Sán
+<strong>✠</strong> guinem sumpsérimus,</td>
+<td>den hochheiligen <strong>✠</strong> Leib und das <strong>✠</strong>
+Blut Deines Sohnes empfangen,</td>
+</tr>
+<tr class="even">
+<td>omni benedictióne cælésti et grátia repleámur.</td>
+<td>mit allem himmlischen Segen und mit Gnade erfüllt werden.</td>
+</tr>
+<tr class="odd">
+<td>Per eúndem Christum, Dóminum nostrum. Amen.</td>
+<td>Durch ihn, Christus, unseren Herrn. Amen.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="memento-für-die-verstorbenen">Memento für die Verstorbenen</h3>
+<blockquote>
+<p>Nachdem der Priester vor der heiligen Wandlung den Segen für die
+Lebenden erbeten hat, bittet er nun auch für die Verstorbenen.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 46%" />
+<col style="width: 53%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Meménto étiam, Dómine, famulórum famularúmque tuárum
+<strong>N.</strong> et <strong>N.</strong>, qui nos præcessérunt cum
+signo fidei, et dórmient in somno pacis.</td>
+<td>Gedenke auch, Herr, Deiner Diener und Dienerinnen
+<strong>N.</strong> und <strong>N.</strong>, die uns mit dem Zeichen des
+Glaubens vorangegangen sind und die nun ruhen im Frieden.</td>
+</tr>
+<tr class="even">
+<td>Ipsis, Dómine, et ómnibus in Christo quiescéntibus</td>
+<td>Herr, wir flehen zu Dir, gewähre ihnen und allen in Christus
+Ruhenden</td>
+</tr>
+<tr class="odd">
+<td>locum refrigérii, lucis et pacis ut indúlgeas, deprecámur.</td>
+<td>den Ort der Erquickung, des Lichtes und des Friedens.</td>
+</tr>
+<tr class="even">
+<td>Per eúndem Christum, Dóminum nostrum. Amen.</td>
+<td>Durch ihn, Christus, unseren Herrn. Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 60 -->
+<h3 id="nobis-quoque">Nobis quoque</h3>
+<blockquote>
+<p>Dieses Gebet bittet vor allem für den anwesenden Klerus. Die ersten
+Worte spricht der Priester etwas lauter. Er selbst und die anwesenden
+Geistlichen schlagen sich dazu an die Brust.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 49%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nobis quoque peccatóribus fámulis tuis,</td>
+<td>Auch uns Sündern, Deinen Dienern,</td>
+</tr>
+<tr class="even">
+<td>de multitúdine miseratiónum tuárum sperántibus,</td>
+<td>die auf die Fülle Deiner Barmherzigkeit hoffen,</td>
+</tr>
+<tr class="odd">
+<td>partem áliquam et societátem donáre dignéris,</td>
+<td>schenke gnädig Anteil und Gemeinschaft</td>
+</tr>
+<tr class="even">
+<td>cum tuis sanctis Apóstolis et Mártyribus:</td>
+<td>mit Deinen heiligen Aposteln und Märtyrern:</td>
+</tr>
+<tr class="odd">
+<td>cum Ioánne, Stéphano, Matthía, Bárnaba, Ignátio, Alexándro,
+Marcellíno, Petro, Felicitate, Perpétua, Agatha, Lúcia, Agnéte, Cæcília,
+Anastásia,</td>
+<td>mit Johannes, Stephanus, Matthias, Barnabas, Ignatius, Alexander,
+Marcellinus, Petrus, Felicitas, Perpetua, Agatha, Lucia, Agnes, Cäcilia,
+Anastasia</td>
+</tr>
+<tr class="even">
+<td>et ómnibus Sanctis tuis:</td>
+<td>und allen Deinen Heiligen.</td>
+</tr>
+<tr class="odd">
+<td>intra quorum nos consórtium, non aestímator mériti, sed véniæ,
+quáesumus, largítor admítte.</td>
+<td>Nimm uns auf in ihre Gemeinschaft, nicht als Wäger unseres
+Verdienstes, sondern, so bitten wir, als Spender der Gnade.</td>
+</tr>
+<tr class="even">
+<td>Per Christum, Dóminum nostrum.</td>
+<td>Durch Christus, unseren Herrn.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 61 -->
+<h3 id="per-quem">Per quem</h3>
+<blockquote>
+<p>In frühchristlicher Zeit fand an dieser Stelle eine Segnung von
+Naturalien statt. Das „Per quem“ ist eine feststehende Schlussformel
+alter Segensgebete. Noch heute wird in der Ölweihmesse am Gründonnerstag
+an dieser Stelle das Krankenöl gesegnet.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Per quem hæc ómnia, Dómine, semper bona creas,</td>
+<td>Durch ihn erschaffst Du, Herr, immerfort all diese Gaben,</td>
+</tr>
+<tr class="even">
+<td>sanctí <strong>✠</strong> ficas, vivi <strong>✠</strong> ficas, bene
+<strong>✠</strong> dícis</td>
+<td>hei <strong>✠</strong> ligst, be <strong>✠</strong> lebst, seg
+<strong>✠</strong> nest</td>
+</tr>
+<tr class="odd">
+<td>et præstas nobis.</td>
+<td>und gewährst sie uns.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="per-ipsum">Per ipsum</h3>
+<blockquote>
+<p>Der Priester macht mit der Hostie drei Kreuzzeichen über dem Kelch
+und dann zwei Kreuzzeichen über dem Korporale. Zu den Worten <em>„omnis
+honor et glória“</em> erhebt er Hostie und Kelch, um noch einmal die
+Darbringung jenes Opfers zum Ausdruck zu bringen, durch welches dem
+himmlischen Vater <em>„alle Ehre und Verherrlichung“</em> zuteil wird.
+An dieser Stelle wird ein Glockenzeichen gegeben.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 51%" />
+<col style="width: 48%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Per <strong>✠</strong> ipsum, et cum <strong>✠</strong> ipso, et in
+<strong>✠</strong> ipso,</td>
+<td>Durch <strong>✠</strong> ihn und mit <strong>✠</strong> ihm und in
+<strong>✠</strong> ihm</td>
+</tr>
+<tr class="even">
+<td>est tibi Deo Patri <strong>✠</strong> omnipoténti,</td>
+<td>ist Dir, Gott, allmächtiger <strong>✠</strong> Vater,</td>
+</tr>
+<tr class="odd">
+<td>in unitáte Spíritus <strong>✠</strong> Sancti,</td>
+<td>in der Einheit des Heiligen <strong>✠</strong> Geistes,</td>
+</tr>
+<tr class="even">
+<td>omnis honor, et glória.</td>
+<td>alle Ehre und Verherrlichung.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Und mit erhobener Stimme singt oder spricht er:</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Per ómnia sǽcula sæculórum.</td>
+<td>℣ Von Ewigkeit zu Ewigkeit.</td>
+</tr>
+<tr class="even">
+<td>℟ Amen.</td>
+<td>℟ Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 62 -->
+<h3 id="pater-noster">Pater noster</h3>
+<blockquote>
+<p>Das Gebet des Herrn schließt feierlich den Kanon ab und ist
+insbesondere durch seine vierte Bitte, die nicht nur das irdische Brot
+meint, zugleich auch eine Überleitung zur heiligen Kommunion.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 41%" />
+<col style="width: 58%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Orémus: Præcéptis salútaribus móniti, et divína institutione
+formáti, audémus dícere:</td>
+<td>℣ Lasset uns beten. Durch heilbringende Anordnung gemahnt und durch
+göttliche Belehrung angeleitet, wagen wir zu sprechen:</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 51%" />
+<col style="width: 48%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pater noster, qui es in cælis:</td>
+<td>Vater unser im Himmel,</td>
+</tr>
+<tr class="even">
+<td>Sanctificétur nomen tuum:</td>
+<td>geheiligt werde Dein Name,</td>
+</tr>
+<tr class="odd">
+<td>Advéniat regnum tuum:</td>
+<td>Dein Reich komme,</td>
+</tr>
+<tr class="even">
+<td>Fiat volúntas tua,</td>
+<td>Dein Wille geschehe,</td>
+</tr>
+<tr class="odd">
+<td>sicut in cælo, et in terra.</td>
+<td>wie im Himmel, so auf Erden.</td>
+</tr>
+<tr class="even">
+<td>Panem nostrum cotidiánum da nobis hódie:</td>
+<td>Unser tägliches Brot gib uns heute;</td>
+</tr>
+<tr class="odd">
+<td>Et dimítte nobis débita nostra,</td>
+<td>und vergib uns unsere Schuld,</td>
+</tr>
+<tr class="even">
+<td>sicut et nos dimíttimus debitóribus nostris.</td>
+<td>wie auch wir vergeben unseren Schuldigern,</td>
+</tr>
+<tr class="odd">
+<td>Et ne nos indúcas in tentatiónem.</td>
+<td>und führe uns nicht in Versuchung,</td>
+</tr>
+<tr class="even">
+<td>℟ Sed líbera nos a malo.</td>
+<td>℟ sondern erlöse uns von dem Bösen.</td>
+</tr>
+<tr class="odd">
+<td>℣ Amen.</td>
+<td>℣ Amen.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="embolismus">Embolismus</h3>
+<blockquote>
+<p>Im Embolismus wird die letzte Vater-unser-Bitte fortgeführt und
+ausgedeutet. Mit der anschließenden Pax wird der Kanon endgültig zum
+Abschluss gebracht.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 40%" />
+<col style="width: 59%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Líbera nos, quǽsumus, Dómine,</td>
+<td>Erlöse uns, wir bitten Dich, Herr,</td>
+</tr>
+<tr class="even">
+<td>ab ómnibus malis, prætéritis, præsentibus et futúris:</td>
+<td>von allen Übeln, den vergangenen, gegenwärtigen und
+zukünftigen,</td>
+</tr>
+<tr class="odd">
+<td>et intercedénte beáta et gloriósa semper Vírgine Dei Genetríce
+María,</td>
+<td>und auf die Fürsprache der seligen und glorreichen immerwährenden
+Jungfrau und Gottesgebärerin Maria,</td>
+</tr>
+<tr class="even">
+<td>cum beátis Apóstolis tuis Petro et Paulo,</td>
+<td>der heiligen Apostel Petrus und Paulus</td>
+</tr>
+<tr class="odd">
+<td>atque Andréa, et ómnibus Sanctis,</td>
+<td>sowie Andreas und aller Heiligen</td>
+</tr>
+<tr class="even">
+<td>da propítius pacem in diébus nostris:</td>
+<td>gib gnädig Frieden in unseren Tagen,</td>
+</tr>
+<tr class="odd">
+<td>ut, ope misericórdiæ tuæ adiúti,</td>
+<td>damit wir mit Hilfe Deiner Gnade</td>
+</tr>
+<tr class="even">
+<td>et a peccáto simus semper líberi</td>
+<td>allzeit von Sünden frei</td>
+</tr>
+<tr class="odd">
+<td>et ab omni perturbatióne secúri.</td>
+<td>und vor jeder Verwirrung gesichert seien.</td>
+</tr>
+<tr class="even">
+<td>Per eúndem Dóminum nostrum Iesum Christum, Fílium tuum:</td>
+<td>Durch unseren Herrn Jesus Christus, Deinen Sohn,</td>
+</tr>
+<tr class="odd">
+<td>Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus:</td>
+<td>der mit Dir lebt und herrscht in der Einheit des Heiligen Geistes,
+Gott,</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 63 -->
+<blockquote>
+<p>An dieser Stelle bricht der Priester die Hostie über dem Kelch in
+zwei Teile. So werden noch einmal der Opfertod Jesu und die Öffnung
+seiner heiligen Seite zeichenhaft dargestellt. Dieses Symbol wurde von
+der frühen Christenheit als so stark empfunden, dass man das
+<em>„Brotbrechen“</em> als Bezeichnung für das gesamte eucharistische
+Opfer gebrauchte (vgl. Apg 2,42). Die rechte Hälfte der heiligen Hostie
+legt der Priester auf die Patene und bricht von der linken nochmals
+einen kleinen Teil ab, mit dem er zu den folgenden Worten drei
+Kreuzzeichen über den Kelch macht.</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Per ómnia sǽcula sæculórum.</td>
+<td>℣ von Ewigkeit zu Ewigkeit.</td>
+</tr>
+<tr class="even">
+<td>℟ Amen.</td>
+<td>℟ Amen.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 45%" />
+<col style="width: 54%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Pax <strong>✠</strong> Dómini sit <strong>✠</strong> semper vobís
+<strong>✠</strong> cum.</td>
+<td>℣ Der Friede <strong>✠</strong> des Herrn <strong>✠</strong> sei
+allezeit mit <strong>✠</strong> euch.</td>
+</tr>
+<tr class="even">
+<td>℟ Et cum spíritu tuo.</td>
+<td>℟ Und mit deinem Geiste.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Dann lässt er das kleine Teilchen der Hostie in den Kelch gleiten.
+Wie zuvor die zweigeteilte Wandlung auf den gewaltsamen Opfertod
+hinwies, so kann die Vermischung beider Gestalten als symbolische
+Zusammenführung von Leib und Blut Christi zur Darstellung der
+Auferstehung gedeutet werden.</p>
+</blockquote>
+<!-- Seite 64 -->
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hæc commíxtio, et consecrátio Córporis et Sánguinis Dómini nostri
+Iesu Christi, fiat accipiéntibus nobis in vitam ætérnam. Amen.</td>
+<td>Diese Mischung und Weihung des Leibes und Blutes unseres Herrn Jesus
+Christus gereiche uns Empfangenden zum ewigen Leben. Amen.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="kommunion">Kommunion</h2>
+<blockquote>
+<p>Es entspricht der <em>„Logik der Liebe“</em>, dass sie die Nähe zum
+Geliebten sucht und mit ihm vereint zu sein wünscht. Genau das ist der
+Sinn des eucharistischen Sakramentes. <em>„Communio“</em> bedeutet
+übersetzt <em>„Vereinigung“</em>, denn in der heiligen Kommunion werden
+wir als Glieder seiner Kirche zusammen mit dieser mit dem Herrn vereint.
+Jene göttliche Liebe, die sich sterbend für uns am Kreuz dahingab, wirbt
+darum, dass auch wir uns ihr hingeben, und zwar aus ganzem Herzen, aus
+ganzer Seele und mit all unserer Kraft (vgl. Mk 12,30).<br />
+Jesus sagt: <em>„Wer mein Fleisch isst und mein Blut trinkt, bleibt in
+mir und ich in ihm.“</em> (Joh 6,56)</p>
+</blockquote>
+<h3 id="agnus-dei">Agnus Dei</h3>
+<blockquote>
+<p>Als der Glaube Abrahams durch Gott erprobt wurde und dieser mit
+seinem geliebten Sohn zum Opfer ging, fragte Isaak: <em>„Wo ist das Lamm
+zum Opfer?“</em> Abraham antwortete mit einem prophetischen Wort:
+<em>„Gott selbst wird für das Lamm zum Opfer sorgen.“</em> Im Gestrüpp
+fand Abraham dann nicht ein Lamm, sondern einen Widder (vgl. Gen 22,
+6–13). In ihrem vollen Sinn wurde die Prophetie Abrahams erst in jenem
+erfüllt, auf den Johannes der Täufer hinwies, als er sagte: <em>„Seht
+das Lamm Gottes, das hinwegnimmt die Sünden der Welt.“</em> (Joh 1,29)
+Jeweils zum Wort <em>„nobis“</em> schlägt man sich (außer im Requiem)
+mit der rechten Hand an die Brust.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 43%" />
+<col style="width: 56%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Agnus Dei, qui tollis peccáta mundi: miserére nobis.</td>
+<td>Lamm Gottes, Du nimmst hinweg die Sünden der Welt, erbarme Dich
+unser.</td>
+</tr>
+<tr class="even">
+<td>Agnus Dei, qui tollis peccáta mundi: miserére nobis.</td>
+<td>Lamm Gottes, Du nimmst hinweg die Sünden der Welt, erbarme Dich
+unser.</td>
+</tr>
+<tr class="odd">
+<td>Agnus Dei, qui tollis peccáta mundi: dona nobis pacem.</td>
+<td>Lamm Gottes, Du nimmst hinweg die Sünden der Welt, gib uns den
+Frieden.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 65 -->
+<h3 id="friedensgebet">Friedensgebet</h3>
+<blockquote>
+<p>Dieses Gebet bezieht sich auf die Abschiedsreden Jesu (Joh 14,27) und
+erinnert eindrücklich an das Geheimnis priesterlicher Gewalt. Der
+Priester ist in ganz besonderer Weise gerufen, heiligmäßig zu leben,
+doch selbst ein unwürdiger priesterlicher Lebenswandel kann die Würde
+und Wirksamkeit der Sakramente nicht mindern (vgl. KKK 1584). – Im
+Requiem entfallen Friedensgebet und Friedenskuss.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dómine Iesu Christe,</td>
+<td>Herr Jesus Christus,</td>
+</tr>
+<tr class="even">
+<td>qui dixísti Apóstolis tuis:</td>
+<td>der Du Deinen Aposteln gesagt hast:</td>
+</tr>
+<tr class="odd">
+<td>Pacem relínquo vobis, pacem meam do vobis:</td>
+<td>Frieden hinterlasse ich euch, meinen Frieden gebe ich euch,</td>
+</tr>
+<tr class="even">
+<td>ne respícias peccáta mea,</td>
+<td>schau nicht auf meine Sünden,</td>
+</tr>
+<tr class="odd">
+<td>sed fidem Ecclésiæ tuæ;</td>
+<td>sondern auf den Glauben Deiner Kirche,</td>
+</tr>
+<tr class="even">
+<td>eámque secúndum voluntátem tuam pacificáre</td>
+<td>und nach Deinem Willen verleihe ihr gnädig Frieden</td>
+</tr>
+<tr class="odd">
+<td>et coadunáre dignéris:</td>
+<td>und Einheit,</td>
+</tr>
+<tr class="even">
+<td>Qui vivis et regnas Deus per ómnia sǽcula sæculórum. Amen.</td>
+<td>der Du lebst und herrschst, Gott, von Ewigkeit zu Ewigkeit.
+Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 66 -->
+<blockquote>
+<p>Im levitierten Amt küssen nun Priester und Diakon den Altar, und der
+Priester gibt dem Diakon den Friedenskuss. Dieser trägt ihn weiter zu
+den anwesenden Klerikern.</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Pax tecum.</td>
+<td>℣ Der Friede sei mit dir.</td>
+</tr>
+<tr class="even">
+<td>℟ Et cum spíritu tuo.</td>
+<td>℟ Und mit deinem Geiste.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="kommuniongebete">Kommuniongebete</h3>
+<blockquote>
+<p>Die beiden folgenden Gebete eignen sich auch für die Gläubigen ganz
+vorzüglich zur Vorbereitung auf die heilige Kommunion.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dómine Iesu Christe, Fili Dei vivi,</td>
+<td>Herr Jesus Christus, Sohn des lebendigen Gottes,</td>
+</tr>
+<tr class="even">
+<td>qui ex voluntáte Patris, coopérante Spíritu Sancto,</td>
+<td>der Du nach dem Willen des Vaters, unter Mitwirkung des Heiligen
+Geistes,</td>
+</tr>
+<tr class="odd">
+<td>per mortem tuam mundum vivificásti:</td>
+<td>durch Deinen Tod der Welt das Leben geschenkt hast,</td>
+</tr>
+<tr class="even">
+<td>líbera me per hoc sacrosánctum Corpus et Sánguinem tuum</td>
+<td>erlöse mich durch diesen Deinen hochheiligen Leib und Dein Blut</td>
+</tr>
+<tr class="odd">
+<td>ab ómnibus iniquitátibus meis et univérsis malis:</td>
+<td>von all meinen Sünden und von jeglichem Übel.</td>
+</tr>
+<tr class="even">
+<td>et fac me tuis semper inhærére mandátis,</td>
+<td>Gib, dass ich Deinen Geboten immer treu bleibe,</td>
+</tr>
+<tr class="odd">
+<td>et a te numquam separári permíttas:</td>
+<td>und lass nicht zu, dass ich jemals von Dir getrennt werde,</td>
+</tr>
+<tr class="even">
+<td>Qui cum eódem Deo Patre et Spíritu Sancto vivis et regnas Deus in
+sǽcula sæculórum. Amen.</td>
+<td>der Du mit Gott dem Vater und dem Heiligen Geist lebst und
+herrschst, Gott, in alle Ewigkeit. Amen.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 45%" />
+<col style="width: 54%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Percéptio Córporis tui,</td>
+<td>Der Genuss Deines Leibes,</td>
+</tr>
+<tr class="even">
+<td>Dómine Iesu Christe,</td>
+<td>Herr Jesus Christus,</td>
+</tr>
+<tr class="odd">
+<td>quod ego indignus súmere præsumo,</td>
+<td>den ich Unwürdiger zu empfangen wage,</td>
+</tr>
+<tr class="even">
+<td>non mihi provéniat in iudícium et condemnatíonem:</td>
+<td>gereiche mir nicht zum Gericht und zur Verdammnis,</td>
+</tr>
+<tr class="odd">
+<td>sed pro tua piétate prosit mihi ad tutaméntum mentis et córporis, et
+ad medélam percipiéndam:</td>
+<td>sondern um Deiner Güte willen sei er mir Schutz und Heilmittel für
+Seele und Leib,</td>
+</tr>
+<tr class="even">
+<td>Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti Deus:
+per ómnia sæcula sæculórum. Amen.</td>
+<td>der Du lebst und herrschst mit Gott dem Vater in der Einheit des
+Heiligen Geistes, Gott, von Ewigkeit zu Ewigkeit. Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 67 -->
+<h3 id="kommunion-des-priesters">Kommunion des Priesters</h3>
+<blockquote>
+<p>Nach einer Kniebeuge nimmt der Priester beide Teile der Hostie und
+spricht:</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Panem cæléstem accípiam,</td>
+<td>Das himmlische Brot will ich nehmen</td>
+</tr>
+<tr class="even">
+<td>et nomen Dómini invocábo.</td>
+<td>und anrufen den Namen des Herrn.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Leicht verbeugt schlägt er sich dreimal an die Brust und spricht:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dómine, non sum dignus, ut intres sub tectum meum:</td>
+<td>O Herr, ich bin nicht würdig, dass Du eingehst unter mein Dach,</td>
+</tr>
+<tr class="even">
+<td>sed tantum dic verbo, et sanábitur ánima mea.</td>
+<td>aber sprich nur ein Wort, so wird meine Seele gesund.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Er zeichnet mit der heiligen Hostie ein Kreuz vor sich und spricht,
+bevor er den Leib des Herrn kommuniziert:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 51%" />
+<col style="width: 48%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Corpus Dómini nostri Iesu Christi <strong>✠</strong></td>
+<td>Der Leib unseres Herrn Jesus Christus <strong>✠</strong></td>
+</tr>
+<tr class="even">
+<td>custódiat ánimam meam in vitam ætérnam. Amen.</td>
+<td>bewahre meine Seele zum ewigen Leben. Amen.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 68 -->
+<blockquote>
+<p>Dann ergreift er den Kelch mit dem Kostbaren Blut und spricht:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 43%" />
+<col style="width: 56%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Quid retríbuam Dómino pro ómnibus, quæ retríbuit mihi?</td>
+<td>Was soll ich dem Herrn vergelten für alles, was er an mir getan
+hat?</td>
+</tr>
+<tr class="even">
+<td>Cálicem salutáris accípiam, et nomen Dómini invocábo.</td>
+<td>Den Kelch des Heils will ich ergreifen und anrufen den Namen des
+Herrn.</td>
+</tr>
+<tr class="odd">
+<td>Laudans invocábo Dóminum,</td>
+<td>Lobpreisend rufe ich zum Herrn,</td>
+</tr>
+<tr class="even">
+<td>et ab inimícis meis salvus ero.</td>
+<td>und vor meinen Feinden werde ich sicher sein.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 51%" />
+<col style="width: 48%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sanguis Dómini nostri Iesu Christi <strong>✠</strong></td>
+<td>Das Blut unseres Herrn Jesus Christus <strong>✠</strong></td>
+</tr>
+<tr class="even">
+<td>custódiat ánimam meam in vitam ætérnam. Amen.</td>
+<td>bewahre meine Seele zum ewigen Leben. Amen.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="kommunion-der-gläubigen">Kommunion der Gläubigen</h3>
+<blockquote>
+<p>Wo dies üblich ist, kann vor der heiligen Kommunion noch einmal das
+<strong>Confíteor</strong> mit <strong>Misereátur</strong> und
+<strong>Indulgéntiam</strong> gebetet werden (siehe S. 12).<br />
+Dann wendet sich der Priester den Gläubigen zu, zeigt ihnen den Leib des
+Herrn und spricht:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Ecce Agnus Dei, ecce qui tollit peccáta mundi.</td>
+<td>℣ Seht das Lamm Gottes, das hinwegnimmt die Sünden der Welt.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Die Gläubigen antworten <strong>dreimal</strong> mit den Worten und
+in der Gesinnung des Hauptmanns von Kapharnaum (Mt 8,9) und
+<strong>schlagen sich dazu mit der rechten Hand an die
+Brust</strong>.</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 45%" />
+<col style="width: 54%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℟ Dómine, non sum dignus, ut intres sub tectum meum: sed tantum dic
+verbo, et sanábitur ánima mea.</td>
+<td>℟ O Herr, ich bin nicht würdig, dass Du eingehst unter mein Dach,
+aber sprich nur ein Wort, so wird meine Seele gesund.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 69 -->
+<blockquote>
+<p>Um die heilige Kommunion zu empfangen, muss man katholisch und
+<strong>im Stand der Gnade sein</strong> (vgl. KKK 1400) sowie die
+Nüchternheit von mindestens (!) einer Stunde eingehalten haben (CIC can
+919).<br />
+Wer sich einer schweren Sünde bewusst ist, <em>„darf selbst dann, wenn
+er tiefe Reue empfindet, die heilige Kommunion nicht empfangen, bevor er
+(in der heiligen Beichte) die sakramentale Absolution erhalten hat“</em>
+(KKK 1457), denn so sagt der heilige Apostel Paulus:<br />
+<em>„Wer unwürdig dieses Brot isst oder den Kelch des Herrn trinkt, der
+wird schuldig am Leib und Blut des Herrn. Es prüfe ein jeder sich
+selbst, und so esse er von dem Brot und trinke aus dem Kelch. Denn wer
+unwürdig isst und trinkt, der isst und trinkt sich das Gericht, da er
+den Leib des Herrn nicht unterscheidet.“</em> (1 Kor 11, 27–30)<br />
+Wer nicht zur heiligen Kommunion geht, möge einfach auf seinem Platz
+bleiben und in sich die Sehnsucht nach der Vereinigung mit Jesus
+Christus erwecken.</p>
+</blockquote>
+<blockquote>
+<p>Zum Empfang der heiligen Kommunion knien die Gläubigen an der
+Kommunionbank nieder. Sobald der Priester oder Diakon vor sie hintritt,
+öffnen sie den Mund, legen die Zunge auf die untere Lippe und empfangen
+ehrfürchtig das Sakrament, <strong>ohne dabei Amen zu sagen</strong>. In
+diesem Ritus ist <strong>Handkommunion nicht möglich</strong>. Der
+Priester macht über jeden ein Kreuzzeichen und legt ihm die heilige
+Hostie direkt auf die Zunge, indem er spricht:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 49%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Corpus Dómini nostri Iesu Christi <strong>✠</strong> custódiat
+ánimam tuam in vitam ætérnam. Amen.</td>
+<td>Der Leib unseres Herrn Jesus Christus <strong>✠</strong> bewahre
+deine Seele zum ewigen Leben. Amen.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="purifikation">Purifikation</h3>
+<blockquote>
+<p>Nach der Kommunion folgt die Reinigung der heiligen Gefäße (Patene,
+Kelch und Ziborium) und die <em>Ablution</em> der vier Fingerspitzen,
+mit denen der Priester den Leib des Herrn berührt hat. Dazu betet er
+still:</p>
+</blockquote>
+<!-- Seite 70 -->
+<table>
+<colgroup>
+<col style="width: 34%" />
+<col style="width: 65%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Quod ore súmpsimus, Dómine, pura mente cápiámus:</td>
+<td>Was wir mit dem Mund empfangen haben, Herr,</td>
+</tr>
+<tr class="even">
+<td>et de múnere temporáli fiat nobis remédium sempitérnum.</td>
+<td>das lass uns auch mit reinem Herzen aufnehmen, und aus der
+zeitlichen Gabe werde uns ein ewiges Heilmittel.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 41%" />
+<col style="width: 58%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Corpus tuum, Dómine, quod súmpsi,</td>
+<td>Dein Leib, Herr, den ich empfangen,</td>
+</tr>
+<tr class="even">
+<td>et Sanguis, quem potávi,</td>
+<td>und das Blut, das ich getrunken habe,</td>
+</tr>
+<tr class="odd">
+<td>adhæreat vísceribus meis:</td>
+<td>bleibe stets in meinem Innersten;</td>
+</tr>
+<tr class="even">
+<td>et præsta:</td>
+<td>gib,</td>
+</tr>
+<tr class="odd">
+<td>ut in me non remáneat scélerum mácula,</td>
+<td>dass in mir kein Sündenmakel zurückbleibe,</td>
+</tr>
+<tr class="even">
+<td>quem pura et sancta refecérunt sacraménta:</td>
+<td>da mich diese reinen und heiligen Geheimnisse neu gestärkt
+haben,</td>
+</tr>
+<tr class="odd">
+<td>Qui vivis et regnas in sǽcula sæculórum. Amen.</td>
+<td>der Du lebst und herrschst in alle Ewigkeit. Amen.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="nachmesse">Nachmesse</h2>
+<blockquote>
+<p>Der Schlussteil der hl. Messe gleicht deutlich der Voremssse, auch
+wenn er wesentlich kürzer ist. Es wird wieder laut gebetet, der Kelch
+ist mit dem Velum bedeckt und das Messbuch steht auf der
+Epistelseite.<br />
+Zunächst rezitiert der Priester den Vers zur <em>Communio</em>, der von
+der Schola bereits gesungen wurde.</p>
+</blockquote>
+<h3 id="communio">Communio</h3>
+<p><strong>⊙ Communio</strong> <em>(zu finden beim entsprechenden Tag
+oder Fest)</em></p>
+<blockquote>
+<p>Der Priester küsst den Altar, wendet sich um, breitet wieder beide
+Arme zum Volk hin aus und spricht:</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Dóminus vobíscum.</td>
+<td>℣ Der Herr sei mit euch.</td>
+</tr>
+<tr class="even">
+<td>℟ Et cum spíritu tuo.</td>
+<td>℟ Und mit deinem Geiste.</td>
+</tr>
+<tr class="odd">
+<td>℣ Orémus.</td>
+<td>℣ Lasset uns beten.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 71 -->
+<h3 id="postcommunio">Postcommunio</h3>
+<blockquote>
+<p>Dann betet er auf der Epistelseite mit erhobenen Händen die
+Postcommunio.</p>
+</blockquote>
+<p><strong>⊙ Postcommunio</strong> <em>(zu finden beim entsprechenden
+Tag oder Fest)</em></p>
+<blockquote>
+<p>Nach der Postcommunio antwortet man: ℟ Amen.</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℟ Amen.</td>
+<td>℟ Amen.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ite-missa-est">Ite Missa est</h3>
+<blockquote>
+<p>Der Priester küsst den Altar und wendet sich dem Volk zu. Dann singt
+oder spricht er – im Hochamt der Diakon – das <em>Ite, missa est</em>.
+Dieses Wort erinnert daran, dass ein Christ sich nicht der Welt anpassen
+darf (vgl. Röm 12,2). Vielmehr sollen wir <em>„Salz der Erde“</em> und
+<em>„Licht der Welt“</em> sein (Mt 5,13–16) und den Menschen das
+Evangelium verkünden (Mk 16,15).</p>
+</blockquote>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Dóminus vobíscum.</td>
+<td>℣ Der Herr sei mit euch.</td>
+</tr>
+<tr class="even">
+<td>℟ Et cum spíritu tuo.</td>
+<td>℟ Und mit deinem Geiste.</td>
+</tr>
+<tr class="odd">
+<td>℣ Ite, missa est.</td>
+<td>℣ Geht hin, ihr seid gesendet.</td>
+</tr>
+<tr class="even">
+<td>℟ Deo grátias.</td>
+<td>℟ Dank sei Gott.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Nun legt der Priester die gefalteten Hände an den Altar und betet
+still und mit verneigtem Haupt:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 40%" />
+<col style="width: 59%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pláceat tibi, sancta Trínitas,</td>
+<td>Es möge Dir wohlgefallen, heilige Dreifaltigkeit,</td>
+</tr>
+<tr class="even">
+<td>obséquium servitútis meæ:</td>
+<td>die Huldigung meines Dienstes.</td>
+</tr>
+<tr class="odd">
+<td>et præsta;</td>
+<td>Gewähre,</td>
+</tr>
+<tr class="even">
+<td>ut sacrifícium,</td>
+<td>dass das Opfer,</td>
+</tr>
+<tr class="odd">
+<td>quod óculis tuæ maiestátis indignus óbtuli,</td>
+<td>das ich Unwürdiger vor den Augen Deiner Majestät dargebracht
+habe,</td>
+</tr>
+<tr class="even">
+<td>tibi sit acceptábile,</td>
+<td>Dir angenehm sei,</td>
+</tr>
+<tr class="odd">
+<td>mihíque et ómnibus, pro quibus illud óbtuli,</td>
+<td>und mir und allen, für die ich es dargebracht habe,</td>
+</tr>
+<tr class="even">
+<td>sit, te miseránte, propitiábile.</td>
+<td>durch Dein Erbarmen zur Versöhnung gereiche.</td>
+</tr>
+<tr class="odd">
+<td>Per Christum, Dóminum nostrum. Amen.</td>
+<td>Durch Christus, unseren Herrn. Amen.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="segen">Segen</h3>
+<blockquote>
+<p>Der Priester küsst den Altar, hebt Augen und Hände empor, verneigt
+sich vor dem Altarkreuz und gibt, dem Volk zugewandt, den Segen. Dieser
+Schlusssegen soll ein Abbild jenes Segens sein, den der Herr bei seiner
+Himmelfahrt den Aposteln gab, und wie es damals die Apostel taten, so
+knien auch wir zum Segen nieder (Lk 24, 50–53).</p>
+</blockquote>
+<!-- Seite 72 -->
+<table>
+<colgroup>
+<col style="width: 46%" />
+<col style="width: 53%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Benedícat vos omnípotens Deus, Pater, et Fílius,
+<strong>✠</strong> et Spíritus Sanctus.</td>
+<td>℣ Es segne euch der allmächtige Gott, der Vater und der Sohn
+<strong>✠</strong> und der Heilige Geist.</td>
+</tr>
+<tr class="even">
+<td>℟ Amen.</td>
+<td>℟ Amen.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="schlussevangelium">Schlussevangelium</h3>
+<blockquote>
+<p>Schließlich betet der Priester auf der Evangelienseite das
+Schlussevangelium. Auch dieses hat den Charakter eines Segens. Es fasst
+in wunderbarer Weise wesentliche Inhalte unseres Glaubens zusammen, und
+wer auch nur ein wenig in das Geheimnis der hl. Messe eingedrungen ist,
+wird wie Johannes sagen können: <em>„Wir haben seine Herrlichkeit
+gesehen!“</em></p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℣ Dóminus vobíscum.</td>
+<td>℣ Der Herr sei mit euch.</td>
+</tr>
+<tr class="even">
+<td>℟ Et cum spíritu tuo.</td>
+<td>℟ Und mit deinem Geiste.</td>
+</tr>
+<tr class="odd">
+<td>℣ <strong>✠</strong> Inítium sancti Evangélii secúndum Ioánnem.</td>
+<td>℣ <strong>✠</strong> Anfang des heiligen Evangeliums nach
+Johannes.</td>
+</tr>
+<tr class="even">
+<td>℟ Glória tibi, Dómine.</td>
+<td>℟ Ehre sei Dir, o Herr.</td>
+</tr>
+</tbody>
+</table>
+<p><em>Joh 1, 1–14</em></p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>In princípio erat Verbum,</td>
+<td>Im Anfang war das Wort –</td>
+</tr>
+<tr class="even">
+<td>et Verbum erat apud Deum,</td>
+<td>und das Wort war bei Gott –</td>
+</tr>
+<tr class="odd">
+<td>et Deus erat Verbum.</td>
+<td>und Gott war das Wort <em>(= der Sohn)</em>.</td>
+</tr>
+<tr class="even">
+<td>Hoc erat in princípio apud Deum.</td>
+<td>Dieser war im Anfang bei Gott.</td>
+</tr>
+<tr class="odd">
+<td>Omnia per ipsum facta sunt:</td>
+<td>Alles ist durch IHN geworden –</td>
+</tr>
+<tr class="even">
+<td>et sine ipso factum est nihil,</td>
+<td>und ohne IHN ist nichts geworden –</td>
+</tr>
+<tr class="odd">
+<td>quod factum est:</td>
+<td>was geworden ist</td>
+</tr>
+<tr class="even">
+<td>in ipso vita erat,</td>
+<td>in IHM war das Leben –</td>
+</tr>
+<tr class="odd">
+<td>et vita erat lux hóminum:</td>
+<td>und das Leben war das Licht der Menschen –</td>
+</tr>
+<tr class="even">
+<td>et lux in ténebris lucet,</td>
+<td>und das Licht leuchtet in der Finsternis,</td>
+</tr>
+<tr class="odd">
+<td>et ténebræ eam non comprehendérunt.</td>
+<td>und die Finsternis hat es nicht ergriffen.</td>
+</tr>
+<tr class="even">
+<td>Fuit homo missus a Deo,</td>
+<td>Es ward ein Mensch, gesandt von Gott,</td>
+</tr>
+<tr class="odd">
+<td>cui nomen erat Ioánnes.</td>
+<td>sein Name war Johannes;</td>
+</tr>
+<tr class="even">
+<td>Hic venit in testimónium,</td>
+<td>dieser kam zum Zeugnis,</td>
+</tr>
+<tr class="odd">
+<td>ut testimónium perhibéret de lúmine,</td>
+<td>damit er Zeugnis gebe vom Licht,</td>
+</tr>
+<tr class="even">
+<td>ut omnes créderent per illum.</td>
+<td>damit alle zum Glauben kämen durch ihn;</td>
+</tr>
+<tr class="odd">
+<td>Non erat ille lux,</td>
+<td>nicht war er das Licht,</td>
+</tr>
+<tr class="even">
+<td>sed ut testimónium perhibéret de lúmine.</td>
+<td>sondern damit er Zeugnis gebe vom Licht.</td>
+</tr>
+<tr class="odd">
+<td>Erat lux vera,</td>
+<td>Es war das wahre Licht,</td>
+</tr>
+<tr class="even">
+<td>quæ illúminat omnem hóminem veniéntem in hunc mundum.</td>
+<td>das jeden Menschen erleuchtet, kommend in die Welt.</td>
+</tr>
+<tr class="odd">
+<td>In mundo erat,</td>
+<td>Er war in der Welt,</td>
+</tr>
+<tr class="even">
+<td>et mundus per ipsum factus est,</td>
+<td>und die Welt ist durch IHN geworden,</td>
+</tr>
+<tr class="odd">
+<td>et mundus eum non cognóvit.</td>
+<td>und die Welt hat IHN nicht erkannt.</td>
+</tr>
+<tr class="even">
+<td>In própria venit,</td>
+<td>Er kam in das Seine,</td>
+</tr>
+<tr class="odd">
+<td>et sui eum non recepérunt.</td>
+<td>doch die Seinen nahmen IHN nicht auf.</td>
+</tr>
+<tr class="even">
+<td>Quotquot autem recepérunt eum,</td>
+<td>Die IHN aber aufnahmen:</td>
+</tr>
+<tr class="odd">
+<td>dedit eis potestátem fílios Dei fíeri,</td>
+<td>Ihnen gab er Vollmacht, Kinder Gottes zu werden,</td>
+</tr>
+<tr class="even">
+<td>his, qui credunt in nómine eius:</td>
+<td>denen, die an SEINEN Namen glauben,</td>
+</tr>
+<tr class="odd">
+<td>qui non ex sanguínibus,</td>
+<td>die nicht aus dem Geblüt,</td>
+</tr>
+<tr class="even">
+<td>neque ex voluntáte carnis,</td>
+<td>auch nicht aus dem Willen des Fleisches,</td>
+</tr>
+<tr class="odd">
+<td>neque ex voluntáte viri,</td>
+<td>auch nicht aus dem Willen des Mannes,</td>
+</tr>
+<tr class="even">
+<td>sed ex Deo nati sunt.</td>
+<td>sondern aus Gott geboren sind.</td>
+</tr>
+</tbody>
+</table>
+<!-- Seite 73 -->
+<blockquote>
+<p>Nun <strong>beugt man das Knie</strong>:</p>
+</blockquote>
+<table>
+<colgroup>
+<col style="width: 45%" />
+<col style="width: 54%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Lateinisch</th>
+<th style="text-align: center;">Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><strong>Et Verbum caro factum
+est,</strong></td>
+<td style="text-align: center;"><strong>Und das Wort ist Fleisch
+geworden</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><strong>et habitávit in
+nobis.</strong></td>
+<td style="text-align: center;"><strong>und hat unter uns
+gewohnt.</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 40%" />
+<col style="width: 59%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Et vídimus glóriam eius,</td>
+<td>Und wir haben SEINE Herrlichkeit gesehen,</td>
+</tr>
+<tr class="even">
+<td>glóriam quasi Unigéniti a Patre,</td>
+<td>die Herrlichkeit als des Eingeborenen vom Vater,</td>
+</tr>
+<tr class="odd">
+<td>plenum grátiæ et veritátis.</td>
+<td>voll Gnade und Wahrheit.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Lateinisch</th>
+<th>Deutsch</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>℟ Deo grátias.</td>
+<td>℟ Dank sei Gott.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="quelle">📖 Quelle</h2>
+<blockquote>
+<p><strong>Ordo Missae. Die Ordnung der heiligen Messe nach der
+außerordentlichen Form des Römischen Ritus</strong> Herausgegeben von P.
+Martin Ramm FSSP Priesterbruderschaft St. Petrus, Thalwil 2021 ISBN:
+978-3-96316-040-0</p>
+</blockquote>
+<p><a href="https://petrusverlag.de/index.php?artikelid=27">Zum Buch im
+Petrusverlag</a></p>
+<script>/**
+ * JavaScript for Ordo Missae - Enhanced functionality
+ * Features: Toggle explanations, navigation, dialog formatting, scroll spy
+ */
+
+(function() {
+    'use strict';
+    
+    // State management
+    let explanationsVisible = true;
+    let navigationOpen = false;
+    let toggleButton;
+    let navToggleButton;
+    let sidebar;
+    let chapterIndicator;
+    let currentChapter = '';
+    
+    /**
+     * Initialize all functionality when DOM is loaded
+     */
+    function initialize() {
+        createUI();
+        createNavigation();
+        setupEventListeners();
+        fixTableColumns();
+        formatDialogElements();
+        formatBibleVerses();
+        initializeScrollSpy();
+        
+        // Initial state - show all explanations
+        showAllExplanations();
+    }
+    
+    /**
+     * Create UI elements
+     */
+    function createUI() {
+        // Create explanation toggle button
+        toggleButton = document.createElement('button');
+        toggleButton.className = 'explanation-toggle';
+        toggleButton.innerHTML = '📖 Erklärungen ausblenden';
+        toggleButton.setAttribute('aria-label', 'Erklärungen ein- oder ausblenden');
+        toggleButton.setAttribute('title', 'Alle Erklärungen (graue Kästen) ein- oder ausblenden');
+        document.body.appendChild(toggleButton);
+        
+        // Create navigation toggle button
+        navToggleButton = document.createElement('button');
+        navToggleButton.className = 'nav-toggle';
+        navToggleButton.innerHTML = '☰';
+        navToggleButton.setAttribute('aria-label', 'Navigation öffnen/schließen');
+        navToggleButton.setAttribute('title', 'Kapitelliste ein- oder ausblenden');
+        document.body.appendChild(navToggleButton);
+        
+        // Create chapter indicator
+        chapterIndicator = document.createElement('div');
+        chapterIndicator.className = 'chapter-indicator';
+        chapterIndicator.innerHTML = 'Ordo Missæ';
+        document.body.appendChild(chapterIndicator);
+    }
+    
+    /**
+     * Set up event listeners
+     */
+    function setupEventListeners() {
+        toggleButton.addEventListener('click', toggleExplanations);
+        navToggleButton.addEventListener('click', toggleNavigation);
+        
+        // Keyboard accessibility
+        document.addEventListener('keydown', function(e) {
+            // Toggle explanations with Ctrl+E or Alt+E
+            if ((e.ctrlKey || e.altKey) && e.key === 'e') {
+                e.preventDefault();
+                toggleExplanations();
+            }
+            // Toggle navigation with Ctrl+N or Alt+N
+            if ((e.ctrlKey || e.altKey) && e.key === 'n') {
+                e.preventDefault();
+                toggleNavigation();
+            }
+            // Close navigation with Escape
+            if (e.key === 'Escape' && navigationOpen) {
+                toggleNavigation();
+            }
+        });
+        
+        // Close navigation when clicking outside
+        document.addEventListener('click', function(e) {
+            if (navigationOpen && sidebar && !sidebar.contains(e.target) && e.target !== navToggleButton) {
+                toggleNavigation();
+            }
+        });
+        
+        // Scroll spy
+        window.addEventListener('scroll', throttle(updateScrollSpy, 100));
+    }
+    
+    /**
+     * Toggle visibility of all explanations
+     */
+    function toggleExplanations() {
+        explanationsVisible = !explanationsVisible;
+        
+        if (explanationsVisible) {
+            showAllExplanations();
+            toggleButton.innerHTML = '📖 Erklärungen ausblenden';
+            toggleButton.setAttribute('title', 'Alle Erklärungen (graue Kästen) ausblenden');
+        } else {
+            hideAllExplanations();
+            toggleButton.innerHTML = '📖 Erklärungen einblenden';
+            toggleButton.setAttribute('title', 'Alle Erklärungen (graue Kästen) einblenden');
+        }
+        
+        // Add visual feedback
+        toggleButton.style.transform = 'scale(0.95)';
+        setTimeout(() => {
+            toggleButton.style.transform = 'scale(1)';
+        }, 100);
+    }
+    
+    /**
+     * Show all blockquote explanations with fade-in effect
+     */
+    function showAllExplanations() {
+        const blockquotes = document.querySelectorAll('blockquote');
+        
+        blockquotes.forEach((blockquote, index) => {
+            // Remove hidden class
+            blockquote.classList.remove('hidden');
+            
+            // Add fade-in animation with slight delay for each element
+            setTimeout(() => {
+                blockquote.classList.add('fade-in');
+                blockquote.style.opacity = '1';
+            }, index * 50); // Stagger the animations
+            
+            // Clean up animation class
+            setTimeout(() => {
+                blockquote.classList.remove('fade-in');
+            }, 300 + (index * 50));
+        });
+    }
+    
+    /**
+     * Hide all blockquote explanations with fade-out effect
+     */
+    function hideAllExplanations() {
+        const blockquotes = document.querySelectorAll('blockquote');
+        
+        blockquotes.forEach((blockquote, index) => {
+            // Add fade-out animation
+            blockquote.classList.add('fade-out');
+            blockquote.style.opacity = '0';
+            
+            // Hide after animation completes
+            setTimeout(() => {
+                blockquote.classList.add('hidden');
+                blockquote.classList.remove('fade-out');
+            }, 300);
+        });
+    }
+    
+    /**
+     * Count visible explanations for accessibility
+     */
+    function updateToggleButtonText() {
+        const totalExplanations = document.querySelectorAll('blockquote').length;
+        const visibleExplanations = document.querySelectorAll('blockquote:not(.hidden)').length;
+        
+        if (visibleExplanations === 0) {
+            toggleButton.setAttribute('aria-label', `Alle ${totalExplanations} Erklärungen sind ausgeblendet`);
+        } else if (visibleExplanations === totalExplanations) {
+            toggleButton.setAttribute('aria-label', `Alle ${totalExplanations} Erklärungen sind sichtbar`);
+        } else {
+            toggleButton.setAttribute('aria-label', `${visibleExplanations} von ${totalExplanations} Erklärungen sind sichtbar`);
+        }
+    }
+    
+    /**
+     * Handle responsive layout changes
+     */
+    function handleResize() {
+        // Adjust button position on mobile
+        if (window.innerWidth <= 768) {
+            toggleButton.style.position = 'static';
+            toggleButton.style.width = '100%';
+            toggleButton.style.marginBottom = '20px';
+        } else {
+            toggleButton.style.position = 'fixed';
+            toggleButton.style.width = 'auto';
+            toggleButton.style.marginBottom = '0';
+        }
+    }
+    
+    /**
+     * Save user preference to localStorage
+     */
+    function savePreference() {
+        try {
+            localStorage.setItem('ordo-missae-explanations-visible', explanationsVisible);
+        } catch (e) {
+            // localStorage might not be available (e.g., in private browsing)
+            console.log('Could not save preference to localStorage');
+        }
+    }
+    
+    /**
+     * Load user preference from localStorage
+     */
+    function loadPreference() {
+        try {
+            const saved = localStorage.getItem('ordo-missae-explanations-visible');
+            if (saved !== null) {
+                explanationsVisible = saved === 'true';
+            }
+        } catch (e) {
+            // localStorage might not be available
+            console.log('Could not load preference from localStorage');
+        }
+    }
+    
+    /**
+     * Create hierarchical navigation sidebar
+     */
+    function createNavigation() {
+        sidebar = document.createElement('nav');
+        sidebar.className = 'nav-sidebar';
+        
+        const title = document.createElement('h3');
+        title.textContent = 'Navigation';
+        sidebar.appendChild(title);
+        
+        const ul = document.createElement('ul');
+        
+        // Wait a bit for DOM to be fully ready, then find headings
+        setTimeout(() => {
+            const allHeadings = document.querySelectorAll('h2, h3');
+            // Filter out navigation title and any headings inside nav-sidebar
+            const headings = Array.from(allHeadings).filter(heading => {
+                return !heading.closest('.nav-sidebar') && heading.textContent.trim() !== 'Navigation';
+            });
+            console.log(`Found ${headings.length} headings total`); // Debug
+            
+            let currentChapterItem = null;
+            let currentSubList = null;
+            let chapterCount = 0;
+            let subCount = 0;
+            
+            headings.forEach((heading, index) => {
+                console.log(`Processing heading ${index + 1}: ${heading.tagName} - "${heading.textContent}"`); // Debug
+                
+                const li = document.createElement('li');
+                const a = document.createElement('a');
+                
+                if (heading.tagName === 'H2') {
+                    // Main chapter
+                    chapterCount++;
+                    subCount = 0;
+                    const id = `chapter-${chapterCount}`;
+                    heading.id = id;
+                    
+                    a.href = `#${id}`;
+                    a.textContent = heading.textContent;
+                    a.className = 'chapter-main';
+                    
+                    // Add expand/collapse toggle for chapters with subsections
+                    const toggle = document.createElement('span');
+                    toggle.className = 'chapter-toggle';
+                    toggle.innerHTML = '▶';
+                    toggle.style.display = 'none'; // Initially hidden, shown if subsections exist
+                    
+                    a.appendChild(toggle);
+                    
+                    // Click handler for main chapter
+                    a.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        
+                        // Check if clicking on toggle
+                        if (e.target.classList.contains('chapter-toggle')) {
+                            toggleSubsections(li);
+                        } else {
+                            heading.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                            // Close navigation on mobile after clicking
+                            if (window.innerWidth <= 768) {
+                                toggleNavigation();
+                            }
+                        }
+                    });
+                    
+                    li.appendChild(a);
+                    ul.appendChild(li);
+                    
+                    currentChapterItem = li;
+                    currentSubList = null;
+                    
+                } else if (heading.tagName === 'H3') {
+                    // Subsection - but if no current chapter, create a standalone entry
+                    if (!currentChapterItem) {
+                        // Create a standalone H3 entry
+                        chapterCount++;
+                        const id = `chapter-${chapterCount}`;
+                        heading.id = id;
+                        
+                        a.href = `#${id}`;
+                        a.textContent = heading.textContent;
+                        a.className = 'chapter-main'; // Treat as main chapter
+                        
+                        a.addEventListener('click', function(e) {
+                            e.preventDefault();
+                            heading.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                            if (window.innerWidth <= 768) {
+                                toggleNavigation();
+                            }
+                        });
+                        
+                        li.appendChild(a);
+                        ul.appendChild(li);
+                        
+                    } else {
+                        // Regular subsection under current chapter
+                        subCount++;
+                        const id = `chapter-${chapterCount}-${subCount}`;
+                        heading.id = id;
+                        
+                        // Create subsection list if it doesn't exist
+                        if (!currentSubList) {
+                            currentSubList = document.createElement('ul');
+                            currentSubList.className = 'nav-subsections'; // Start collapsed
+                            currentChapterItem.appendChild(currentSubList);
+                            
+                            // Show the toggle arrow for the parent chapter
+                            const toggle = currentChapterItem.querySelector('.chapter-toggle');
+                            if (toggle) {
+                                toggle.style.display = 'inline';
+                                toggle.innerHTML = '▶'; // Start with closed arrow
+                                toggle.classList.remove('expanded');
+                            }
+                        }
+                        
+                        a.href = `#${id}`;
+                        a.textContent = heading.textContent;
+                        a.className = 'chapter-sub';
+                        
+                        a.addEventListener('click', function(e) {
+                            e.preventDefault();
+                            heading.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                            // Close navigation on mobile after clicking
+                            if (window.innerWidth <= 768) {
+                                toggleNavigation();
+                            }
+                        });
+                        
+                        li.appendChild(a);
+                        currentSubList.appendChild(li);
+                    }
+                }
+            });
+            
+            console.log(`Navigation created with ${ul.children.length} main items`); // Debug
+        }, 100); // Small delay to ensure DOM is ready
+        
+        sidebar.appendChild(ul);
+        document.body.appendChild(sidebar);
+    }
+    
+    /**
+     * Toggle subsections visibility
+     */
+    function toggleSubsections(chapterItem) {
+        const subsections = chapterItem.querySelector('.nav-subsections');
+        const toggle = chapterItem.querySelector('.chapter-toggle');
+        
+        if (subsections && toggle) {
+            const isExpanded = subsections.classList.contains('expanded');
+            
+            if (isExpanded) {
+                subsections.classList.remove('expanded');
+                toggle.innerHTML = '▶';
+                toggle.classList.remove('expanded');
+            } else {
+                subsections.classList.add('expanded');
+                toggle.innerHTML = '▼';
+                toggle.classList.add('expanded');
+            }
+        }
+    }
+    
+    /**
+     * Toggle navigation sidebar
+     */
+    function toggleNavigation() {
+        navigationOpen = !navigationOpen;
+        
+        if (navigationOpen) {
+            sidebar.classList.add('open');
+            document.body.classList.add('nav-open');
+            navToggleButton.innerHTML = '✕';
+            navToggleButton.setAttribute('title', 'Navigation schließen');
+        } else {
+            sidebar.classList.remove('open');
+            document.body.classList.remove('nav-open');
+            navToggleButton.innerHTML = '☰';
+            navToggleButton.setAttribute('title', 'Navigation öffnen');
+        }
+    }
+    
+    /**
+     * Fix table column widths to be exactly 50/50
+     */
+    function fixTableColumns() {
+        const tables = document.querySelectorAll('table');
+        
+        tables.forEach(table => {
+            // Add colgroup with fixed widths
+            const colgroup = document.createElement('colgroup');
+            const col1 = document.createElement('col');
+            const col2 = document.createElement('col');
+            
+            col1.style.width = '50%';
+            col2.style.width = '50%';
+            
+            colgroup.appendChild(col1);
+            colgroup.appendChild(col2);
+            
+            // Insert colgroup as first child
+            table.insertBefore(colgroup, table.firstChild);
+        });
+    }
+    
+    /**
+     * Format dialog elements with beautiful liturgical colors
+     */
+    function formatDialogElements() {
+        const tables = document.querySelectorAll('table');
+        
+        tables.forEach(table => {
+            const rows = table.querySelectorAll('tr');
+            
+            rows.forEach(row => {
+                const firstCell = row.querySelector('td:first-child');
+                const secondCell = row.querySelector('td:last-child');
+                
+                if (firstCell && secondCell) {
+                    const firstText = firstCell.textContent.trim();
+                    const secondText = secondCell.textContent.trim();
+                    
+                    // Check for liturgical symbols and apply styling to entire row
+                    if (firstText.includes('℣')) { // Versicle (Priest)
+                        // Color the symbols in both columns
+                        firstCell.innerHTML = firstCell.innerHTML.replace(/℣/g, '<span class="dialog-versicle">℣</span>');
+                        if (secondText.includes('℣')) {
+                            secondCell.innerHTML = secondCell.innerHTML.replace(/℣/g, '<span class="dialog-versicle">℣</span>');
+                        }
+                        row.classList.add('dialog-row-versicle');
+                        
+                    } else if (firstText.includes('℟')) { // Response (People)
+                        // Color the symbols in both columns
+                        firstCell.innerHTML = firstCell.innerHTML.replace(/℟/g, '<span class="dialog-response">℟</span>');
+                        if (secondText.includes('℟')) {
+                            secondCell.innerHTML = secondCell.innerHTML.replace(/℟/g, '<span class="dialog-response">℟</span>');
+                        }
+                        row.classList.add('dialog-row-response');
+                    }
+                }
+            });
+        });
+    }
+    
+    /**
+     * Format bible verses automatically
+     */
+    function formatBibleVerses() {
+        // Find italic text that looks like bible verses (contains "Psalm" or numbers with dashes)
+        const italicElements = document.querySelectorAll('em');
+        
+        italicElements.forEach(em => {
+            const text = em.textContent.trim();
+            // Check if it matches bible verse patterns
+            if (text.match(/^(Psalm|Psalmus|Canticum|\d+\s*Könige|\d+\s*Samuel|\d+\s*Chronik)\s*\d+/i) ||
+                text.match(/\d+,\s*\d+[–—-]\d+/) ||
+                text.match(/^[A-Za-z]+\s*\d+,\s*\d+/)) {
+                
+                em.classList.add('bible-verse');
+            }
+        });
+    }
+    
+    
+    /**
+     * Initialize scroll spy functionality
+     */
+    function initializeScrollSpy() {
+        updateScrollSpy();
+    }
+    
+    /**
+     * Update scroll spy - highlight current section and expand parent
+     */
+    function updateScrollSpy() {
+        const allHeadings = document.querySelectorAll('h2, h3');
+        const navLinks = document.querySelectorAll('.nav-sidebar a');
+        let currentElement = null;
+        let currentChapterElement = null;
+        
+        // Find current section based on scroll position
+        allHeadings.forEach(heading => {
+            const rect = heading.getBoundingClientRect();
+            if (rect.top <= 100) {
+                currentElement = heading;
+                if (heading.tagName === 'H2') {
+                    currentChapterElement = heading;
+                }
+            }
+        });
+        
+        // If we're in a subsection, find its parent chapter
+        if (currentElement && currentElement.tagName === 'H3' && !currentChapterElement) {
+            const prevH2 = findPreviousH2(currentElement);
+            if (prevH2) {
+                currentChapterElement = prevH2;
+            }
+        }
+        
+        // Update navigation highlighting
+        navLinks.forEach(link => link.classList.remove('active'));
+        
+        if (currentElement) {
+            // Highlight current section
+            const targetHref = `#${currentElement.id}`;
+            const activeLink = document.querySelector(`.nav-sidebar a[href="${targetHref}"]`);
+            if (activeLink) {
+                activeLink.classList.add('active');
+                
+                // If it's a subsection, expand its parent chapter
+                if (activeLink.classList.contains('chapter-sub')) {
+                    const parentLi = activeLink.closest('.nav-sidebar > ul > li');
+                    if (parentLi) {
+                        const subsections = parentLi.querySelector('.nav-subsections');
+                        const toggle = parentLi.querySelector('.chapter-toggle');
+                        if (subsections && !subsections.classList.contains('expanded')) {
+                            subsections.classList.add('expanded');
+                            toggle.innerHTML = '▼';
+                            toggle.classList.add('expanded');
+                        }
+                    }
+                }
+            }
+            
+            // Update chapter indicator with current section
+            const displayText = currentChapterElement ? currentChapterElement.textContent : currentElement.textContent;
+            chapterIndicator.textContent = displayText;
+            chapterIndicator.style.opacity = '1';
+            
+            // Hide indicator after 3 seconds if not scrolling
+            clearTimeout(chapterIndicator.hideTimeout);
+            chapterIndicator.hideTimeout = setTimeout(() => {
+                chapterIndicator.style.opacity = '0';
+            }, 3000);
+        }
+    }
+    
+    /**
+     * Find the previous H2 heading for a given H3
+     */
+    function findPreviousH2(h3Element) {
+        let current = h3Element.previousElementSibling;
+        while (current) {
+            if (current.tagName === 'H2') {
+                return current;
+            }
+            current = current.previousElementSibling;
+        }
+        return null;
+    }
+    
+    /**
+     * Throttle function for better performance
+     */
+    function throttle(func, wait) {
+        let timeout;
+        return function executedFunction(...args) {
+            const later = () => {
+                clearTimeout(timeout);
+                func(...args);
+            };
+            clearTimeout(timeout);
+            timeout = setTimeout(later, wait);
+        };
+    }
+    
+    /**
+     * Enhanced toggle with preference saving
+     */
+    function toggleExplanations() {
+        explanationsVisible = !explanationsVisible;
+        
+        if (explanationsVisible) {
+            showAllExplanations();
+            toggleButton.innerHTML = '📖 Erklärungen ausblenden';
+            toggleButton.setAttribute('title', 'Alle Erklärungen (graue Kästen) ausblenden');
+        } else {
+            hideAllExplanations();
+            toggleButton.innerHTML = '📖 Erklärungen einblenden';
+            toggleButton.setAttribute('title', 'Alle Erklärungen (graue Kästen) einblenden');
+        }
+        
+        // Save preference
+        savePreference();
+        
+        // Update accessibility info
+        setTimeout(updateToggleButtonText, 350);
+        
+        // Add visual feedback
+        toggleButton.style.transform = 'scale(0.95)';
+        setTimeout(() => {
+            toggleButton.style.transform = 'scale(1)';
+        }, 100);
+    }
+    
+    /**
+     * Initialize everything when DOM is ready
+     */
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initialize);
+    } else {
+        initialize();
+    }
+    
+    // Handle window resize for responsive design
+    window.addEventListener('resize', handleResize);
+    
+    // Load user preference
+    loadPreference();
+    
+    // Apply initial state based on preference
+    document.addEventListener('DOMContentLoaded', function() {
+        if (!explanationsVisible) {
+            setTimeout(() => {
+                hideAllExplanations();
+                toggleButton.innerHTML = '📖 Erklärungen einblenden';
+                toggleButton.setAttribute('title', 'Alle Erklärungen (graue Kästen) einblenden');
+            }, 100);
+        }
+        
+        // Initial responsive setup
+        handleResize();
+        
+        // Initial accessibility setup
+        setTimeout(updateToggleButtonText, 100);
+    });
+    
+    // Export for testing purposes (if needed)
+    window.OrdoMissae = {
+        toggleExplanations: toggleExplanations,
+        showExplanations: showAllExplanations,
+        hideExplanations: hideAllExplanations,
+        toggleNavigation: toggleNavigation,
+        isExplanationsVisible: () => explanationsVisible,
+        isNavigationOpen: () => navigationOpen,
+        getCurrentChapter: () => currentChapter
+    };
+})();</script>
+</body>
+</html>

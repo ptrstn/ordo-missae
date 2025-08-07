@@ -1,0 +1,550 @@
+/* FSSP Ordo Missae Styling */
+
+/* Root variables for consistent theming */
+:root {
+    --primary-color: #8B0000; /* Dark red like FSSP */
+    --secondary-color: #4A4A4A;
+    --background-color: #FEFEFE;
+    --text-color: #333333;
+    --border-color: #D4AF37; /* Gold accent */
+    --blockquote-bg: #F5F5DC; /* Beige for explanations */
+    --table-border: #B8860B; /* Dark golden rod */
+    --liturgical-red: #DC143C;
+}
+
+/* Global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", "Minion Pro", "Garamond", serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    font-size: 14pt;
+}
+
+/* Typography hierarchy */
+h1, h2, h3 {
+    color: var(--primary-color);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 2.5rem;
+    border-bottom: 3px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem; /* Less space for subtitle */
+}
+
+/* Subtitle styling - elegant and centered */
+.subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--secondary-color);
+    font-style: italic;
+    font-weight: normal;
+    margin: 0.5rem 0 2rem 0;
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-top: 3rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+}
+
+
+/* Liturgical text styling */
+p {
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+/* Blockquotes for explanations - fixed spacing */
+blockquote {
+    background-color: var(--blockquote-bg);
+    border-left: 4px solid var(--border-color);
+    margin: 1rem 0; /* Equal top and bottom margin */
+    padding: 1rem 1.5rem; /* Back to equal padding */
+    font-style: italic;
+    font-size: 0.95rem;
+    border-radius: 0 5px 5px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: opacity 0.3s ease;
+}
+
+/* Remove default margins from paragraphs inside blockquotes */
+blockquote p {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+blockquote.hidden {
+    display: none;
+}
+
+/* Table styling for Latin-German translations - clean, no borders */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 1.5rem 0;
+    background-color: transparent;
+}
+
+/* Force column layout using colgroup */
+table colgroup col:first-child {
+    width: 50%;
+}
+
+table colgroup col:last-child {
+    width: 50%;
+}
+
+th, td {
+    padding: 4px 15px; /* Less vertical padding */
+    text-align: left;
+    border: none;
+    vertical-align: top;
+    background-color: transparent;
+    line-height: 1.3; /* Tighter line spacing */
+}
+
+th {
+    display: none; /* Hide all table headers */
+}
+
+/* Keep hover effect but no alternating colors */
+tr:hover td {
+    background-color: rgba(139, 0, 0, 0.05);
+    transition: background-color 0.2s ease;
+}
+
+/* Dialog rows keep their special hover colors */
+tr.dialog-row-versicle:hover td {
+    background-color: rgba(184, 134, 11, 0.08) !important;
+}
+
+tr.dialog-row-response:hover td {
+    background-color: rgba(70, 130, 180, 0.08) !important;
+}
+
+/* Latin text styling */
+td:first-child {
+    font-style: normal; /* Remove italic */
+    color: var(--secondary-color);
+    font-weight: normal; /* Remove bold */
+}
+
+/* German translation */
+td:last-child {
+    font-weight: normal;
+}
+
+/* Special liturgical symbols */
+.cross {
+    color: var(--liturgical-red);
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* Bible verse references - centered and red */
+.bible-verse {
+    text-align: center;
+    color: var(--primary-color);
+    font-weight: bold;
+    font-style: normal; /* Not italic */
+    margin: 1.5rem 0 1rem 0;
+    font-size: 1.3rem; /* Bigger */
+    letter-spacing: 0.3px;
+}
+
+/* Alternative: for italic text that should be bible verses */
+em.bible-verse {
+    display: block;
+    text-align: center;
+    color: var(--primary-color);
+    font-weight: bold;
+    font-style: normal !important; /* Override the em italic */
+    margin: 1.5rem 0 1rem 0;
+    font-size: 1.3rem; /* Bigger */
+    letter-spacing: 0.3px;
+}
+
+/* Liturgical dialog symbols - beautiful coloring */
+.dialog-versicle {
+    color: #B8860B !important; /* Dark golden rod for priest */
+    font-weight: bold;
+}
+
+.dialog-response {
+    color: #4682B4 !important; /* Steel blue for people's responses */
+    font-weight: bold;
+}
+
+/* Subtle background for dialog rows - no borders, just background */
+tr.dialog-row-versicle td {
+    background-color: rgba(184, 134, 11, 0.04) !important; /* Very light golden */
+}
+
+tr.dialog-row-response td {
+    background-color: rgba(70, 130, 180, 0.04) !important; /* Very light blue */
+}
+
+/* Navigation sidebar */
+.nav-sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 250px;
+    height: 100vh;
+    background-color: var(--background-color);
+    border-right: 2px solid var(--border-color);
+    padding: 10px 10px 120px 15px; /* Much more bottom padding */
+    overflow-y: auto;
+    overflow-x: hidden;
+    z-index: 999;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    box-sizing: border-box;
+    scrollbar-width: thin; /* Firefox */
+    scrollbar-color: var(--border-color) transparent; /* Firefox */
+}
+
+/* Webkit scrollbar styling */
+.nav-sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.nav-sidebar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.nav-sidebar::-webkit-scrollbar-thumb {
+    background-color: var(--border-color);
+    border-radius: 3px;
+}
+
+.nav-sidebar::-webkit-scrollbar-thumb:hover {
+    background-color: var(--primary-color);
+}
+
+.nav-sidebar.open {
+    transform: translateX(0);
+}
+
+.nav-sidebar h3 {
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+.nav-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-sidebar li {
+    margin-bottom: 4px;
+}
+
+/* Main chapter (h2) styling */
+.nav-sidebar > ul > li {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+.nav-sidebar a {
+    display: block;
+    padding: 8px 15px;
+    color: var(--text-color);
+    text-decoration: none;
+    border-radius: 3px;
+    transition: all 0.2s ease;
+    font-size: 0.95rem;
+    font-weight: normal;
+}
+
+/* Main chapter links (h2) */
+.nav-sidebar a.chapter-main {
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--primary-color);
+    padding-left: 10px;
+}
+
+/* Subsection links (h3) */
+.nav-sidebar a.chapter-sub {
+    font-size: 0.9rem;
+    padding-left: 25px;
+    color: var(--secondary-color);
+    font-style: italic;
+}
+
+.nav-sidebar a:hover {
+    background-color: rgba(139, 0, 0, 0.08);
+    color: var(--primary-color);
+}
+
+.nav-sidebar a.active {
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: bold;
+}
+
+/* Collapsible subsections */
+.nav-subsections {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    margin-top: 4px;
+}
+
+.nav-subsections.expanded {
+    max-height: 1000px; /* Increased from 500px to 1000px for more sections */
+}
+
+/* Expand/collapse indicator */
+.chapter-toggle {
+    float: right;
+    transition: transform 0.2s ease;
+    font-size: 0.8rem;
+    color: #999;
+}
+
+.chapter-toggle.expanded {
+    transform: rotate(90deg);
+}
+
+/* Navigation toggle button */
+.nav-toggle {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    z-index: 1001;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.nav-toggle:hover {
+    background-color: #A52A2A;
+    transform: translateY(-2px);
+}
+
+/* Toggle button for explanations */
+.explanation-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+/* Content adjustment when sidebar is open */
+body.nav-open {
+    margin-left: 250px;
+}
+
+/* Current chapter indicator */
+.chapter-indicator {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(139, 0, 0, 0.9);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    z-index: 1000;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.explanation-toggle:hover {
+    background-color: #A52A2A;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.explanation-toggle:active {
+    transform: translateY(0);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+        font-size: 12pt;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    table {
+        font-size: 0.9rem;
+    }
+    
+    th, td {
+        padding: 8px 10px;
+    }
+    
+    .explanation-toggle {
+        top: 80px;
+        right: 10px;
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+    
+    .nav-toggle {
+        top: 10px;
+        left: 10px;
+        padding: 8px 12px;
+        font-size: 16px;
+    }
+    
+    .nav-sidebar {
+        width: 100%;
+        transform: translateX(-100%);
+    }
+    
+    body.nav-open {
+        margin-left: 0;
+    }
+    
+    .chapter-indicator {
+        bottom: 10px;
+        font-size: 0.8rem;
+        padding: 6px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+        font-size: 11pt;
+    }
+    
+    blockquote {
+        padding: 0.8rem 1rem;
+        font-size: 0.9rem;
+    }
+    
+    table {
+        font-size: 0.8rem;
+    }
+}
+
+/* Print styles */
+@media print {
+    .explanation-toggle,
+    .nav-toggle,
+    .nav-sidebar,
+    .chapter-indicator {
+        display: none;
+    }
+    
+    body {
+        font-size: 12pt;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+    }
+    
+    blockquote {
+        break-inside: avoid;
+        background-color: #F5F5F5 !important;
+        border: 1px solid #CCC;
+    }
+    
+    table {
+        break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid var(--table-border);
+    }
+    
+    h1, h2, h3 {
+        break-after: avoid;
+    }
+}
+
+/* Special styling for psalm verses and responsories */
+em {
+    font-style: italic;
+    color: var(--secondary-color);
+}
+
+strong {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+/* Liturgical formatting improvements */
+.psalm-verse {
+    margin-bottom: 0.5rem;
+}
+
+.doxology {
+    margin-top: 1rem;
+    font-style: italic;
+}
+
+/* Animation for smooth transitions */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+.fade-in {
+    animation: fadeIn 0.3s ease-in;
+}
+
+.fade-out {
+    animation: fadeOut 0.3s ease-out;
+}
